@@ -1,3 +1,12 @@
+// Diğer hizmetlerde aşağıdaki mevcut çeviri sunucusu çalışmaya devam eder.
+if (require.main === module && process.env.RENDER_EXTERNAL_HOSTNAME === 'lumina3dstudio.onrender.com') {
+  process.chdir(require('node:path').join(__dirname, 'lumina-studio'));
+  import('./lumina-studio/server.mjs').catch(error => {
+    console.error('LUMİNA Studio başlatılamadı', error.message);
+    process.exitCode = 1;
+  });
+  return;
+}
 const http = require('http');
 const { pipeline } = require('node:stream');
 const fs = require('fs');
