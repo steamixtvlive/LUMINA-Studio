@@ -5,6 +5,8 @@ if (process.env.RENDER_EXTERNAL_HOSTNAME === 'lumina3dstudio.onrender.com') {
   const { execFileSync } = require('node:child_process')
   execFileSync('tar', ['-xzf', 'lumina-studio.tar.gz'], { cwd: __dirname, stdio: 'inherit' })
   const studio = path.join(__dirname, 'lumina-studio')
+  // Form aktarımını büyük model ve arayüz paketinden bağımsız güncelle.
+  fs.copyFileSync(path.join(__dirname, 'lumina-contact.mjs'), path.join(studio, 'contact.mjs'))
   for (const file of ['server.mjs', 'contact.mjs', 'dist/index.html', 'dist/studio.html', 'dist/locale.js', 'dist/release-sizes.json']) {
     if (!fs.statSync(path.join(studio, file)).size) throw Error('Eksik dosya ' + file)
   }
