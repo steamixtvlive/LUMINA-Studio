@@ -5,8 +5,21 @@ if (process.env.RENDER_EXTERNAL_HOSTNAME === 'lumina3dstudio.onrender.com') {
   const { execFileSync } = require('node:child_process')
   execFileSync('tar', ['-xzf', 'lumina-studio.tar.gz'], { cwd: __dirname, stdio: 'inherit' })
   const studio = path.join(__dirname, 'lumina-studio')
-  // Form aktarımını büyük model ve arayüz paketinden bağımsız güncelle.
+  // FormSubmit'in herkese açık form kimliğini kullan. Alıcı adresi siteye yazılmaz.
   fs.copyFileSync(path.join(__dirname, 'lumina-contact.mjs'), path.join(studio, 'contact.mjs'))
+  const dist = path.join(studio, 'dist')
+  fs.copyFileSync(path.join(__dirname, 'lumina-form.js'), path.join(dist, 'lumina-form.js'))
+  for (const page of ['index.html', 'iletisim.html']) {
+    const target = path.join(dist, page)
+    const html = fs.readFileSync(target, 'utf8')
+    const form = '<form class="contactCard" action="/api/contact" method="POST">'
+    if (!html.includes(form) || !html.includes('</body>')) throw Error('Beklenen iletişim formu bulunamadı ' + page)
+    const action = '<form class="contactCard" action="https://formsubmit.co/82a7b274027541c0fc04481e9591336d" method="POST">' +
+      '<input type="hidden" name="_next" value="https://lumina3dstudio.onrender.com/tesekkurler">' +
+      '<input type="hidden" name="_url" value="https://lumina3dstudio.onrender.com/">' +
+      '<input type="hidden" name="_subject" value="LUMİNA Studio · Geri bildirim">'
+    fs.writeFileSync(target, html.replace(form, action).replace('</body>', '<script defer src="/lumina-form.js"></script></body>'))
+  }
   for (const file of ['server.mjs', 'contact.mjs', 'dist/index.html', 'dist/studio.html', 'dist/locale.js', 'dist/release-sizes.json']) {
     if (!fs.statSync(path.join(studio, file)).size) throw Error('Eksik dosya ' + file)
   }
