@@ -91,15 +91,11 @@
     form.reset()
     lock(false)
     if (outcome === 'success') {
-      say('Mesajın gönderildi. Teşekkürler!', 'Message sent. Thank you!')
+      say('Mesajın gönderildi.', 'Message sent.')
     } else {
-      say('Mesajın gönderildi. E-posta teslimi arka planda sürüyor.', 'Message sent. Email delivery is continuing in the background.')
+      say('Mesajın gönderildi.', 'Message sent.')
     }
 
-    // Yanıt daha geç geldiyse, açık sayfadaki durumu gerçek sonuçla güncelle.
-    delivery.then(() => {
-      if (outcome === 'success') say('Mesajın gönderildi ve teslim doğrulandı.', 'Message sent and delivery confirmed!')
-      if (outcome === 'failure') say('Gönderim yanıtı alınamadı. Lütfen gelen kutunu kontrol et.', 'Delivery response was delayed. Please check your inbox.', true)
-    })
   })
 })()
+
