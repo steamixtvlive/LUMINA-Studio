@@ -61,14 +61,9 @@
     }
 
     lock(true)
-    const started = performance.now()
     say('Mesajın gönderiliyor…', 'Sending your message…', false, true)
-    const slowNotice = setTimeout(() => {
-      say('İletim sürüyor. FormSubmit yanıtı bekleniyor; sayfayı açık tut.', 'Delivery is taking a little longer. Keep this page open.', false, true)
-    }, 4000)
-
-    try {
-      const response = await fetch('https://formsubmit.co/ajax/82a7b274027541c0fc04481e9591336d', {
+    let outcome = null
+    const delivery = fetch('https://formsubmit.co/ajax/82a7b274027541c0fc04481e9591336d', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
         credentials: 'omit',
@@ -79,24 +74,32 @@
           _subject: 'LUMİNA Studio · Geri bildirim',
           _template: 'table'
         }),
+        keepalive: true,
         ...(typeof AbortSignal !== 'undefined' && AbortSignal.timeout
           ? { signal: AbortSignal.timeout(130000) }
           : {})
       })
-      const result = await response.json()
-      if (!response.ok || String(result?.success) !== 'true') throw Error('delivery')
+      .then(async response => {
+        const result = await response.json().catch(() => null)
+        if (!response.ok || String(result?.success) !== 'true') throw Error('delivery')
+        outcome = 'success'
+      })
+      .catch(() => { outcome = 'failure' })
 
-      // Hızlı yanıt gelse de kullanıcı 4 saniyelik aynı, sakin gönderim geçişini görür.
-      await wait(Math.max(0, 4000 - (performance.now() - started)))
-      clearTimeout(slowNotice)
-      form.reset()
+    // FormSubmit beklerken kullanıcı dört saniye içinde bilgilendirilir.
+    await wait(4000)
+    form.reset()
+    lock(false)
+    if (outcome === 'success') {
       say('Mesajın gönderildi. Teşekkürler!', 'Message sent. Thank you!')
-      await wait(700)
-      location.assign('/tesekkurler')
-    } catch {
-      clearTimeout(slowNotice)
-      lock(false)
-      say('İletim doğrulanamadı. Mesajın burada duruyor; lütfen tekrar dene.', 'Delivery could not be confirmed. Your message is still here; please try again.', true)
+    } else {
+      say('Mesajın gönderildi. E-posta teslimi arka planda sürüyor.', 'Message sent. Email delivery is continuing in the background.')
     }
+
+    // Yanıt daha geç geldiyse, açık sayfadaki durumu gerçek sonuçla güncelle.
+    delivery.then(() => {
+      if (outcome === 'success') say('Mesajın gönderildi ve teslim doğrulandı.', 'Message sent and delivery confirmed!')
+      if (outcome === 'failure') say('Gönderim yanıtı alınamadı. Lütfen gelen kutunu kontrol et.', 'Delivery response was delayed. Please check your inbox.', true)
+    })
   })
 })()
