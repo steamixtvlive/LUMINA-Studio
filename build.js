@@ -8,32 +8,6 @@ if (process.env.RENDER_EXTERNAL_HOSTNAME === 'lumina3dstudio.onrender.com') {
   // FormSubmit'in herkese açık form kimliğini kullan. Alıcı adresi siteye yazılmaz.
   fs.copyFileSync(path.join(__dirname, 'lumina-contact.mjs'), path.join(studio, 'contact.mjs'))
   const dist = path.join(studio, 'dist')
-  // Duyuruyu yalnızca Stüdyo anasayfasına ekle. Yayın arşivi olduğu gibi kalır.
-  const homePath = path.join(dist, 'index.html')
-  const home = fs.readFileSync(homePath, 'utf8')
-  const anchor = '</div></div></section>\n<section class="wrap" id="galeri">'
-  const copy = 'Yeni oyun motorumuz için LUMİNA Escobar beta modeliyle çalışan bir yapay zekâ ajanı geliştiriyoruz.'
-  const notice = `<aside class="engineNotice" aria-labelledby="engine-title">
-    <svg aria-hidden="true" width="44" height="48" viewBox="0 0 44 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">
-      <path d="M22 3 41 14 22 25 3 14Z" fill="currentColor" fill-opacity=".16"/>
-      <path d="M3 14v20l19 11 19-11V14M22 25v20M3 24l19 11 19-11" opacity=".65"/>
-      <path d="m15 14 7-4 7 4-7 4Z" fill="currentColor"/>
-    </svg>
-    <div><div class="engineName"><strong id="engine-title">LUMİNA Engine</strong><span>Çok yakında</span></div>
-    <small>${copy}</small></div>
-  </aside>`
-  const normalized = home.replace(/\r\n/g, '\n')
-  if (!normalized.includes(anchor) || !normalized.includes('</head>')) throw Error('Stüdyo duyuru alanı bulunamadı')
-  fs.writeFileSync(homePath, normalized.replace(anchor, notice + anchor)
-    .replace('</head>', '<link rel="stylesheet" href="/engine-notice.css"><script defer src="/aura.js"></script></head>'))
-  for (const file of ['aura.js', 'aura-eyes.webp']) {
-    fs.copyFileSync(path.join(__dirname, file), path.join(dist, file))
-  }
-  fs.copyFileSync(path.join(__dirname, 'engine-notice.css'), path.join(dist, 'engine-notice.css'))
-  fs.appendFileSync(path.join(dist, 'english.js'), '\nObject.assign(window.luminaEnglish,' + JSON.stringify({
-    'Çok yakında': 'Coming soon',
-    [copy]: 'We’re building an AI agent for our new game engine, powered by the LUMİNA Escobar beta model.'
-  }) + ');\n')
   fs.copyFileSync(path.join(__dirname, 'lumina-form.js'), path.join(dist, 'lumina-form.js'))
   for (const page of ['index.html', 'iletisim.html']) {
     const target = path.join(dist, page)
