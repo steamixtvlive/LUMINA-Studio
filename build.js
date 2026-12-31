@@ -12,24 +12,50 @@ if (process.env.RENDER_EXTERNAL_HOSTNAME === 'lumina3dstudio.onrender.com') {
   const homePath = path.join(dist, 'index.html')
   const home = fs.readFileSync(homePath, 'utf8')
   const anchor = '</div></div></section>\n<section class="wrap" id="galeri">'
-  const copy = 'Oyun fikrini oynanabilir bir prototipe dönüştüren, kod yazıp test eden bir yapay zekâ ajanı geliştiriyoruz.'
-  const notice = `<aside class="engineNotice" aria-labelledby="engine-title">
-    <svg aria-hidden="true" width="44" height="48" viewBox="0 0 44 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">
-      <path d="M22 3 41 14 22 25 3 14Z" fill="currentColor" fill-opacity=".16"/>
-      <path d="M3 14v20l19 11 19-11V14M22 25v20M3 24l19 11 19-11" opacity=".65"/>
-      <path d="m15 14 7-4 7 4-7 4Z" fill="currentColor"/>
-    </svg>
-    <div><div class="engineName"><strong id="engine-title">LUMİNA Engine</strong><span>Çok yakında</span></div>
-    <small>${copy}</small></div>
-  </aside>`
+  const copy = 'Fikrini anlat, oyununa başla.'
+  const detail = 'LUMİNA Engine ile kod yaz, sahneni canlı önizle ve hataları aynı yerde düzelt.'
+  const notice = `<section class="wrap engineBand" id="engine" aria-labelledby="engine-title">
+    <div class="engineNotice">
+     <svg class="engineWorld" viewBox="0 0 480 200" aria-hidden="true" fill="none">
+      <defs><linearGradient id="eg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#bafff2"/><stop offset=".5" stop-color="#58f6ce"/><stop offset="1" stop-color="#009c92"/></linearGradient>
+      <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#7fffdc" stop-opacity=".35"/><stop offset="1" stop-color="#63f8d7" stop-opacity="0"/></linearGradient></defs>
+      <g stroke="url(#floor)" stroke-width=".7">${Array.from({length:29},(_,i)=>'<path d="M190 97L'+(-520+i*52)+' 211"/>').join('')}</g>
+      <g stroke="#6affde" stroke-opacity=".18" stroke-width=".65">${[113,118,125,135,149,169,195].map(y=>'<path d="M0 '+y+'H460"/>').join('')}</g>
+      <ellipse cx="190" cy="139" rx="111" ry="17" stroke="#75ffe0" stroke-opacity=".45"/><ellipse cx="190" cy="139" rx="86" ry="12" fill="#2bffd7" fill-opacity=".07" stroke="#65ffdc" stroke-opacity=".68"/>
+      <g class="engineStars" fill="#86ffe0">${Array.from({length:45},(_,i)=>'<circle cx="'+(12+i*97%337)+'" cy="'+(4+i*137%151)+'" r="'+(i%3?0.7:1.5)+'" opacity="'+(.2+(i%5)*.15)+'"/>').join('')}</g>
+      <g class="engineMark"><path transform="translate(137 31) scale(2.48)" fill="#0b7771" d="M1 36 21 1l5 9-15 26zM16 36l5-9 5 9zM24 22l5-9 13 23H32z"/><path transform="translate(137 25) scale(2.48)" fill="url(#eg)" d="M1 36 21 1l5 9-15 26zM16 36l5-9 5 9zM24 22l5-9 13 23H32z"/></g>
+     </svg>
+     <div class="engineInfo"><div class="engineName"><strong>LUMİNA Engine</strong><span>Deneysel</span></div>
+      <h2 id="engine-title">${copy}</h2><p>${detail}</p></div>
+     <form class="engineGet" action="/indir/engine" method="get"><button type="submit"><svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor"><path d="M1 1h8.2v8.2H1zM10.8 1H19v8.2h-8.2zM1 10.8h8.2V19H1zM10.8 10.8H19V19h-8.2z"/></svg>Windows için indir</button></form>
+     <div class="engineSlider" role="region" aria-label="Uygulama görüntüleri">
+      <button class="engineShot" type="button" aria-label="Ekran görüntüsünü büyüt">
+       <img src="/engine-gallery/view-1.webp" width="1100" height="660" alt="LUMİNA Engine" decoding="async">
+       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M14 4h6v6m0-6-7 7M4 14v6h6m-6 0 7-7"/></svg>
+      </button>
+      <div class="engineNav"><button type="button" data-shift="-1" aria-label="Önceki ekran">‹</button><span class="sceneCaption">Çalışma alanı</span><span class="screenCount">01 / 06</span><button type="button" data-shift="1" aria-label="Sonraki ekran">›</button></div>
+     </div>
+     <dialog class="engineZoom" aria-label="LUMİNA Engine"><button type="button" class="exitShot" aria-label="Kapat">×</button><img alt="LUMİNA Engine"><div class="engineNav"><button type="button" data-shift="-1" aria-label="Önceki ekran">‹</button><span class="sceneCaption">Çalışma alanı</span><span class="screenCount"></span><button type="button" data-shift="1" aria-label="Sonraki ekran">›</button></div></dialog>
+    </div>
+  </section>`
+  const serverPath = path.join(studio,'server.mjs')
+  const baseServer = fs.readFileSync(serverPath,'utf8')
+  const marker = "if(path.startsWith('/media/'))"
+  if(!baseServer.includes(marker))throw Error('Stüdyo medya yolu bulunamadı')
+  fs.copyFileSync(path.join(__dirname,'engine-download.mjs'),path.join(studio,'engine-download.mjs'))
+  fs.writeFileSync(serverPath,"import {engineDownload} from './engine-download.mjs'\n"+baseServer.replace(marker,"if(path==='/indir/engine')return await engineDownload(req,res)\n  "+marker))
   const normalized = home.replace(/\r\n/g, '\n')
   if (!normalized.includes(anchor) || !normalized.includes('</head>')) throw Error('Stüdyo duyuru alanı bulunamadı')
-  fs.writeFileSync(homePath, normalized.replace(anchor, notice + anchor)
-    .replace('</head>', '<link rel="stylesheet" href="/engine-notice.css?v=2"></head>'))
+  fs.writeFileSync(homePath, normalized.replace(anchor, '</div></div></section>\n' + notice + '\n<section class="wrap" id="galeri">')
+    .replace('</head>', '<link rel="stylesheet" href="/engine-notice.css?v=5"><script defer src="/engine-gallery.js"></script></head>'))
   fs.copyFileSync(path.join(__dirname, 'engine-notice.css'), path.join(dist, 'engine-notice.css'))
+  fs.cpSync(path.join(__dirname,'engine-gallery'),path.join(dist,'engine-gallery'),{recursive:true})
+  fs.copyFileSync(path.join(__dirname,'engine-gallery.js'),path.join(dist,'engine-gallery.js'))
   fs.appendFileSync(path.join(dist, 'english.js'), '\nObject.assign(window.luminaEnglish,' + JSON.stringify({
-    'Çok yakında': 'Coming soon',
-    [copy]: 'We’re building an AI game development agent that turns ideas into playable prototypes, writes code and runs tests.'
+    'Uygulama görüntüleri':'App screenshots','Ekran görüntüsünü büyüt':'Enlarge screenshot','Önceki ekran':'Previous screenshot','Sonraki ekran':'Next screenshot','Çalışma alanı':'Workspace','Proje kılavuzu':'Project guide','Üretim araçları':'Creation tools','Geri bildirim':'Feedback','İzinler':'Permissions','Açılış':'Intro',
+    'Deneysel':'Experimental','Windows için indir':'Download for Windows',
+    [copy]:'From idea to playable game.',
+    [detail]:'Write code, preview your scene live and fix bugs in one place with LUMİNA Engine.'
   }) + ');\n')
   fs.copyFileSync(path.join(__dirname, 'lumina-form.js'), path.join(dist, 'lumina-form.js'))
   for (const page of ['index.html', 'iletisim.html']) {
