@@ -47,7 +47,7 @@ if (process.env.RENDER_EXTERNAL_HOSTNAME === 'lumina3dstudio.onrender.com') {
   const normalized = home.replace(/\r\n/g, '\n')
   if (!normalized.includes(anchor) || !normalized.includes('</head>')) throw Error('Stüdyo duyuru alanı bulunamadı')
   fs.writeFileSync(homePath, normalized.replace(anchor, '</div></div></section>\n' + notice + '\n<section class="wrap" id="galeri">')
-    .replace('</head>', '<link rel="stylesheet" href="/engine-notice.css?v=5"><script defer src="/engine-gallery.js"></script></head>'))
+    .replace('</head>', '<link rel="stylesheet" href="/engine-notice.css?v=6"><script defer src="/engine-gallery.js"></script></head>'))
   fs.copyFileSync(path.join(__dirname, 'engine-notice.css'), path.join(dist, 'engine-notice.css'))
   fs.cpSync(path.join(__dirname,'engine-gallery'),path.join(dist,'engine-gallery'),{recursive:true})
   fs.copyFileSync(path.join(__dirname,'engine-gallery.js'),path.join(dist,'engine-gallery.js'))
