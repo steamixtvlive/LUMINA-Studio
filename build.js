@@ -25,7 +25,10 @@ if (process.env.RENDER_EXTERNAL_HOSTNAME === 'lumina3dstudio.onrender.com') {
   const normalized = home.replace(/\r\n/g, '\n')
   if (!normalized.includes(anchor) || !normalized.includes('</head>')) throw Error('Stüdyo duyuru alanı bulunamadı')
   fs.writeFileSync(homePath, normalized.replace(anchor, notice + anchor)
-    .replace('</head>', '<link rel="stylesheet" href="/engine-notice.css"></head>'))
+    .replace('</head>', '<link rel="stylesheet" href="/engine-notice.css"><script defer src="/aura.js"></script></head>'))
+  for (const file of ['aura.js', 'aura-eyes.webp']) {
+    fs.copyFileSync(path.join(__dirname, file), path.join(dist, file))
+  }
   fs.copyFileSync(path.join(__dirname, 'engine-notice.css'), path.join(dist, 'engine-notice.css'))
   fs.appendFileSync(path.join(dist, 'english.js'), '\nObject.assign(window.luminaEnglish,' + JSON.stringify({
     'Çok yakında': 'Coming soon',
