@@ -1,0 +1,8 @@
+Kenney | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/
+https://kenney.nl/assets/city-kit-commercial
+https://kenney.nl/assets/city-kit-suburban
+https://kenney.nl/assets/furniture-kit
+https://kenney.nl/assets/nature-kit
+https://kenney.nl/assets/car-kit
+Source GLBs: https://github.com/Hidencod/tge-assets/tree/910146fb1a9e598f9eafd3bf0fa6ef8294d5f693/packs
+

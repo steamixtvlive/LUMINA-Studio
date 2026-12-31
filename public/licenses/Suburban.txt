@@ -1,0 +1,5 @@
+1955 Suburban House · cfahlgren1
+https://huggingface.co/datasets/cfahlgren1/1955-suburban-house-3d
+CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+Parsel dışındaki üç ağaç bahçeye alındı. Ön kapıya açılıp kapanma hareketi eklendi.
+Kaynaklar preview/house_preview.glb ve objects/yard altındaki lawn, sidewalk, street_asphalt, street_centre_line, gutter_near, gutter_far, kerb_near_w, kerb_near_e, kerb_far dosyaları. LUMİNA sürümünde bahçe ve yol parçaları parsel boyutuna kesilip birleştirildi. glTF sınırlarını aşan tepe renkleri 0 ile 1 arasına getirildi.

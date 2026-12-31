@@ -1,0 +1,5 @@
+import {createServer} from 'vite'
+import {chromium} from 'playwright-core'
+const server=await createServer({server:{host:'127.0.0.1',port:5190,watch:null,hmr:false},logLevel:'error'});await server.listen()
+const browser=await chromium.launch({channel:'msedge',args:['--enable-unsafe-swiftshader']})
+try{const p=await browser.newPage({viewport:{width:1400,height:900}});p.on('pageerror',e=>console.log('ERR',e.message));await p.goto('http://127.0.0.1:5190/studio.html',{waitUntil:'networkidle'});console.log('hub',await p.locator('#hub').isVisible(),'pack',await p.locator('[data-action="pack:blasters"]').count(),'buttons',await p.locator('.packgrid button').count(),await p.locator('.packbody').innerText());await p.screenshot({path:'evidence/weapon-pack-debug.jpg'})}finally{await browser.close();await server.close()}

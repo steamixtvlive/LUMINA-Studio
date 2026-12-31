@@ -1,0 +1,25 @@
+<!doctype html><meta charset=utf-8><body style="margin:0"><div style="width:400px;height:400px" id="host"></div><script type="module">
+import {Stage} from '/src/stage.js'
+import {catalog} from '/src/catalog.js'
+import {entry,blank} from '/src/state.ts'
+const stage=new Stage(document.getElementById('host'),{camera(){},tick(){}})
+const p=blank()
+p.options.grid=false;p.options.quality=1
+window.catalog=catalog
+window.stage=stage
+window.view=async (key,dir,face=false)=>{
+ if(key!==p.items[0]?.asset){
+  const it=entry(key,key)
+  p.items=[it];p.selected=[it.id]
+  await stage.sync(p)
+  const rec=stage.records.get(it.id)
+  it.offset=rec.pivot
+  if(key==='Spectral')it.rot[1]=-90
+  await stage.sync(p)
+  console.log(key,rec.mats.size,rec.natural.map(v=>v.toFixed(3)).join(' '),rec.morphs.size,rec.nodes.size)
+ }
+ stage.frame(dir,true,dir==='persp'?.90:.8,face)
+ stage.draw()
+ return stage.renderer.domElement.toDataURL()
+}
+</script>

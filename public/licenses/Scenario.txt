@@ -1,0 +1,508 @@
+Scenario · 3D Collection
+https://huggingface.co/datasets/scenario-labs/3d-collection
+Creative Commons Attribution 4.0 International · https://creativecommons.org/licenses/by/4.0/
+Original GLBs. Cropped WebP previews, Turkish titles and non-destructive display animation in LUMİNA Studio.
+
+tripo-46 · Zümrüt zırh · Scenario · Tripo v3-1-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_GF9Pvf5A5YViFzSM7fZq4Xhd/output.glb
+6287cb4bc3053132ae502d610ea1105a9f2c852d1df92d8e5b02291f8290a05a
+
+tripo-115 · Gül konak · Scenario · Tripo v3-1-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_dGSUASUyNTKeM9k3X2JZfA16/output.glb
+7d599f5bd77df6efa15a092c4a785032e2dfa77b23b9d8c2547de672d4606735
+
+tripo-41 · Taş muhafız · Scenario · Tripo p2-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_ENdyYdofJPJBNjrXrSADRA1P/output.glb
+756fbf089ab3817daf3b520fc3ac599ed120ffc447dba86a672f159f3d4ee80f
+
+tripo-95 · Gece devriyesi · Scenario · Tripo v3-0-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_YBdZikZ3VSq86PkF8yvDExqd/output.glb
+954655a0c78b332db85bd702564044529c864248b23e240cd91c808a4a863a40
+
+tripo-27 · Kızıl Kanat · Scenario · Tripo p1-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_BQZ6gsxB2H7TpwEw94vB6DRF/output.glb
+b34a68cd8b969ab92c3c34a9359c48bd704bd8fbb3a621a938aa524cf133b97b
+
+tripo-94 · Dikenli dost · Scenario · Tripo v3-1-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_XnyHkwrbpE93GNL52i6niDSi/output.glb
+4fa222d271cf52502d0b5170a0a6dbf5ee9512e16d6e1897f02a66c352eed55f
+
+tripo-88 · Klasik Roadster · Scenario · Tripo v3-1-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_WEAkDCda9U9JSnPA8B81BtAB/output.glb
+23a3058637612abf9e5cc096659758f72fc0da433f85121dbcf8494669d4dd79
+
+tripo-64 · Sis büyücüsü · Scenario · Tripo p2-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_PzwSAeuaUiGSi5s9xx57D1Kc/output.glb
+edaea4c7371248af628c9448dbebd982f0b5eebce89ade53db467b43a32ac72a
+
+tripo-40 · Nova · Scenario · Tripo v3-1-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_E4fFUH9qiKA24zucbE1qbB1v/output.glb
+827cfb3d4d3f0536a45f709b7090429a024faf9d85b77b138d58d9e343c86e8d
+
+tripo-86 · Bakır tilki · Scenario · Tripo p1-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_Vizb2HvWTuzmfjhF4xE4Rmst/output.glb
+96361c3745822cd5913f7d21322a0740a114855ca73b902fb68d4ed0070a814d
+
+tripo-117 · Yıldız fırlatıcı · Scenario · Tripo p2-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_dqdLbAnr6H93gwDPtM3HZUAR/output.glb
+f780ea7cca56ef0aa095bb3e130d9307e6f45e5a6e28bd0e90e1041ff30e3272
+
+tripo-62 · Kızıl titan · Scenario · Tripo v3-1-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_NYqq1Lhpn9swCDrrXuBqYxEK/output.glb
+aced044446071593114997cd9265c0f9cae7f99acf208e4ff827d1d129736c0c
+
+tripo-180 · Gece atı · Scenario · Tripo p1-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_usVoVXAWb1r4UENmeJJo1wir/output.glb
+254feca29c10caa6f6e112bfb5ec8a42b6fecae255a1e97aa0a65f4f2a09edb7
+
+tripo-140 · Kuzeyin baltası · Scenario · Tripo v3-1-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_htMYTNha6eZFFbuPWyXFWjiP/output.glb
+46d3a0f074c420e69fa4310616ce66745a15da5e83a1f41ed406c67e63547216
+
+tripo-154 · Bakır kalp · Scenario · Tripo v3-1-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_kK3rwBBeXrJHAuCZBRrrqPXZ/output.glb
+b77b18847906a0fd098d2da4302a23c21582ed4aa6fb8742c168cee4635ddc84
+
+tripo-91 · Orman gezgini · Scenario · Tripo v3-1-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_WqSFrCcXLNoekhjJSLLw36iC/output.glb
+0be66cd61c09caf5e2f2c4663b8d8e137078b52d4106e636b5ed6b20ea9ec6ef
+
+tripo-53 · Buz feneri · Scenario · Tripo p2-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_JjygKXM35H3U5RzEZWATYi2u/output.glb
+3995972d913792db60df21bd8f72557cc53f9f819a1a66d74466bc62c9f54f41
+
+tripo-11 · Dalgıç miğferi · Scenario · Tripo p2-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_5cScwkD17sxxPuBeRALT4Pw2/output.glb
+514669ff42c8324d38eca776e027016ca81158796e1f176d0bb91b06c9b1ddd1
+
+tripo-103 · Beyaz zırh · Scenario · Tripo p2-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_bBsT8QFnMLt44yPAS54Q74Q9/output.glb
+c47a5e7eb415f69541b22e5bc629695bca465c13805985448e6f7cfa13f0a455
+
+tripo-83 · Gözcü · Scenario · Tripo p1-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_UZz9TwbLyLqWDtZtMard9pEE/output.glb
+60e3eb6842f032156e21ed2a43b623e0c498bd7cefff1791169864ca828064a8
+
+tripo-55 · Ruby · Scenario · Tripo v3-1-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_K2muPuaDecLDnFE1Etp8xQaq/output.glb
+646dc1067e082ef22e90be56281f3fc91392ef06c69c9ae1cf87ee8eab4f5387
+
+tripo-30 · Dağ gezgini · Scenario · Tripo v2-5-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_BmFiJbLRAANuDtf2srfFgKjG/output.glb
+e4d92fc9d8d9108b3ca3ddfb3a40fa66dfe5e866bfe0ae53c3ed700795681754
+
+tripo-0 · Ceviz sandalye · Scenario · Tripo p1-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_2Awrp8c5KhiNzjUooBNS1npg/output.glb
+221a4c360a9763eb7a28ee9d5f7b6f8979b95c60963c62f9936a7367b97308d9
+
+tripo-3 · Jade · Scenario · Tripo v3-1-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_3UnSHUbEncCKna9QmBE4zM17/output.glb
+72ecc3e68807b4b9a7135ad01bf9164f8c596ce3a2686975a155f71e50b3d1aa
+
+tripo-5 · Kutup kapsülü · Scenario · Tripo p1-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_3tboFV496JgTFnrnBAdijzC9/output.glb
+3c89a84b67d3245dbab87358c7c97022853d7f9f9c2bb5edfb5d10b038403614
+
+tripo-6 · Mercan klasik · Scenario · Tripo v2-5-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_42eevyjRoGVSpZA8T4QQZnTE/output.glb
+0aa69922b862e70cc71d5c4ca40151bd23df5ea713f49358dd6e7200a9d6a78d
+
+tripo-7 · Gölge · Scenario · Tripo p2-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_47DZwy88zqSW127B5mxavWoM/output.glb
+9ef647537235ebb8dd79867db15ba425ba99b7bccfa1fd7952f5b2b3608f7268
+
+tripo-8 · Mars gezgini · Scenario · Tripo v3-1-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_4q1cgygAYadUkgeivnvdJDVx/output.glb
+8bb3e55753bf324ac0796fb0c9c8a63ca74fb6a928ccc0fecd5a90e14d5756c8
+
+tripo-9 · Obsidyen sütun · Scenario · Tripo p2-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_4tAfgi4dn7NpFNmDcyxWUZEe/output.glb
+23da16a2a572cef82f930060730822a27571ac94d336b9d4dff8f1799d019ba3
+
+tripo-10 · Lotus · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_5QtnkVcNNiCfV6aGfryrCVfS/output.glb
+6bab83df11c8dca65f1356106751c50be8574812368896b81603bbf22ca325ee
+
+tripo-12 · Minik dost · Scenario · Tripo p2-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_5ksbfPB25NjNwQjXd7DdCTyY/output.glb
+e310e5c52b29a942ea56b6d64599941ce195a5efa58a9213edf79686deac7f17
+
+tripo-14 · Bambu flüt · Scenario · Tripo p2-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_6usnnfkCU2mB2DpxgNWh6Eyv/output.glb
+2acb3907bea64e14601520961431c31722317adb69e8aab91ec0ef56ab72a64a
+
+tripo-17 · Amber · Scenario · Tripo v3-0-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_7oBbDmEZqaAnPvXPMEULZ32T/output.glb
+766fd8a24cbe38929ca0bce6ac307681027acabb2b69756bea54e071ef706f0b
+
+tripo-18 · Mekanik bekçi · Scenario · Tripo p1-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_7uSSnnBjNW31rdcdvjQBaJzh/output.glb
+c945361365fbe75aca6d76294bd66bd8b4e12c29322f0c4db4ec31f313585049
+
+tripo-19 · Gümüş taç · Scenario · Tripo p1-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_8GbNU8phnJ1XxkpaJc4ZduWM/output.glb
+effeb390d0c610082e6ac0ba80e4cb51b9518092908a96377af7744112af7f79
+
+tripo-20 · Köşe dükkânı · Scenario · Tripo v3-1-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_8KCeqEYAgNWZkJfTEjAkcn8Y/output.glb
+366b1a519b5f0930bdfb4b29519de61700d4f8c86e714efd3bfd43ff2acba6d8
+
+tripo-22 · Gül kemeri · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_9EL5kUsf2HWn84k8eYfLcxiP/output.glb
+31bac053c09a09a35b258f2b120015a3dbe1a82be0c6d2e6440ffaa5f5fb1704
+
+tripo-24 · Atlas · Scenario · Tripo v3-1-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_9g9JAQ31PiVLq6g6BqoUp4Lq/output.glb
+aef8546bd1c4a3d772f3093359c5c7bba5674d7c8abb799c3f2711cad87d28ea
+
+tripo-25 · Kiraz · Scenario · Tripo v2-5-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_AJ98bgcJ161cuxEDq37akdU3/output.glb
+5a15dc6338bf32b792bc3eb7047068d5c0babf9bb836c023a0e64e269195c35a
+
+tripo-26 · Sahil evi · Scenario · Tripo p1-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_ArnXGnBgzp71DyhMfDvi1Rzu/output.glb
+65aec1c990120b3493240852c7d95ba9f71034937c0d90c9bac4808538da58e4
+
+tripo-28 · Antika kafes · Scenario · Tripo p2-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_BRRWVciFtq3RwW3iv11W6DvT/output.glb
+ef8fc714c4404fb9390fa8c61074b1b1fe7ed469da4712c5b66bacb46c559133
+
+tripo-33 · Pazar tezgâhı · Scenario · Tripo p2-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_CV59pBWUaUVysdq63y1Ypd2i/output.glb
+ea2339f8afb7810e43696e39d25f5ed57ee4050f45c7426f4f208915306812fb
+
+tripo-34 · Şakayık · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_CYZC6AV6QGWkNdDphu2soFpR/output.glb
+9f34f6a1270d15a802febf6316550154590521463e8bf978b16fadd3fca354a2
+
+tripo-35 · Mistik muhafız · Scenario · Tripo v2-5-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_Cc3zZUQG2znu9MTvN5p5fEfo/output.glb
+6cbe2037da87c23511377d66e81f43d41ffb79b3e02b59c5fa89290b2ffd5250
+
+tripo-45 · Altın fener · Scenario · Tripo p2-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_FtUxepqUwJdax33FP4CZYW1Z/output.glb
+5efdf2c26850be4228ca29fb75e1b41b82b513f2a8d8e3ca193a9bf3ab6d7423
+
+tripo-47 · Safari çantası · Scenario · Tripo p2-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_GKjk5UhFmUieeGA1QFzeWjsk/output.glb
+954bb1d8114d887594210db04a856079f7b37bad123277e57232df1d30245a9a
+
+tripo-48 · Milo · Scenario · Tripo p1-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_GPuZMdobUQDpkGtBzDfoEvnU/output.glb
+881c8f3e5de7478d46efd0fbaf1bc91062d9f1dd6805ab63eee8b7a7b106a5e1
+
+tripo-50 · Mavi köşk · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_Ho4cTTzjAD2oM5Z6orzzWjYa/output.glb
+c3036fe7af62cba02973b2def3c6e6715b116cf7fe6033b09cda8a5303aee601
+
+tripo-51 · Ateş aslanı · Scenario · Tripo p2-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_HpTAkyVXKuXCUwbdL4d3YbtL/output.glb
+6916ab4550eec64e92955a69c056b5df2502792fac55bd849f8170b3f1ee272d
+
+tripo-52 · Yeşim heykel · Scenario · Tripo v2-5-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_JVXBLkx5iUS3DRFxHJRedGkU/output.glb
+5a1060e41fbe3bbee39b3896902a3410d06614b93fdc0c02da225ce40d3933cc
+
+tripo-58 · Fosil · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_LTuvr9RKsbZJHn9YmZ5M1JtE/output.glb
+688437cb9e3f9f7efdebe190f8534e7fc6bbb7853f4ede05d86302bb6c819def
+
+tripo-60 · Ronan · Scenario · Tripo p2-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_MWQW5U9eFb7YjoRUdcLAKUzP/output.glb
+97a9626a45458f084fae4459cce1666f297071ad4e629557c82b804e45db14a6
+
+tripo-61 · Çöl sondası · Scenario · Tripo p2-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_MqZHt16zYnyhCyNUubfvq8py/output.glb
+f9a562d187ce27ba65cc8c057a07d68dc8dc103e9d59e3e329a4f25108ea4528
+
+tripo-63 · Felix · Scenario · Tripo p1-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_P7MVA7ECDGLG8cj5rq4CtgXM/output.glb
+42553c49afad2ec147641d02f42445134ebdf006d498b0532db6d9a9b2e84966
+
+tripo-65 · Ay baltası · Scenario · Tripo p2-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_QAMrBfFfiKihEY7v5uiye6Bk/output.glb
+0c80c21fd9dfd4bf6cc1b4bb18fbce98dfa14fbf83e41b389f885e730473c097
+
+tripo-66 · Kar canavarı · Scenario · Tripo v3-1-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_QLrg2ZBUgKcwkZnJUQFHoShH/output.glb
+1cb0841780304de8e20383c4a4f7be4b2fa1ef1e947fc04c04db7774fac31cee
+
+tripo-67 · İzci kapsülü · Scenario · Tripo p2-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_QR1tKRhS5Pm3Y8CVa7B3SYoQ/output.glb
+6a3f52b0c1dab7bdb8c4f8b06c1690b9ff0f7c0c6ca7ba9a1791561f439d3b5a
+
+tripo-68 · Gece gölgesi · Scenario · Tripo p2-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_QqWVqzqf51daYGTMhLdNBmd2/output.glb
+b6ad29eef2a3e23486ad663b0384f6e7715f851a401b6005a8c4cee79bd5b00a
+
+tripo-70 · Scarlet · Scenario · Tripo p2-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_RFaxB7XVdRjnFbXEsJpwiJk5/output.glb
+6d7c9c5956d0393a1032e5a0438eacecf9c6a9f532d073b94c046de795fa7b21
+
+tripo-71 · Pilot tavşan · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_RHNeoiziATqoHaAUyakiKV6H/output.glb
+ac4f840eb68bd0d6d58ef75fe372747416a1634fe942eb10846b5ad1b7b5e574
+
+tripo-72 · Ada palmiyesi · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_Rd2kwzrk6WJbcjg12pkMLz3Z/output.glb
+5fc944fe54bc438bd460692ef37edc3e2039dcf9b771532c0cae40b897cbeaa4
+
+tripo-74 · Dağ savaşçısı · Scenario · Tripo p2-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_RxboG8BooLy5jAVJ8Vo4715A/output.glb
+45cd93c802437f39dca7e7589cbbf7e4b263f8b045d6244084e60475fd10d018
+
+tripo-75 · Ejderha başı · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_SJ4gLHRnyX5CbRd3ft1m67P5/output.glb
+6b8ce05704872faa185a0a052a3876bfc821b8a5e7b11556af3340baac92252b
+
+tripo-77 · Saha kamerası · Scenario · Tripo p2-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_SxaEz9YE9ybTJQPk1FjMKsbt/output.glb
+82db24314853bece56ebae359ce69cfcafb86389767b390bbf32fe13a73f440d
+
+tripo-78 · Taret · Scenario · Tripo v3-1-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_Tk9vBGkC8JWorHomtKxnnqTn/output.glb
+047fdcbcfcc4ad68282a49c278339ed80fd7b23a5186d32b2d8044ad674dcb1e
+
+tripo-79 · Orion · Scenario · Tripo p2-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_TkLVa3TZP7kHXvDnN1tvGv8W/output.glb
+07371fa941c8ec14b80f68223403d11b2428e185d45413f86f2f8cb6b37403e8
+
+tripo-80 · Ressam sehpası · Scenario · Tripo p1-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_TmBXvPuDDd6hQohRKc2xA7CD/output.glb
+040613d474db9d2ac51dfe9cf5cae6f0add07fd2cd9a162a8a257ef2c1216a2d
+
+tripo-81 · Kule · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_UQHQMYBDyFgN89uQ1eqhYYgw/output.glb
+11382ae4ace56c39546c66ee754ca547eb53455c8db390b3042f9856d039736a
+
+tripo-82 · Kristal taht · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_UUNmqgsuRtiHM4vdbBxxCspL/output.glb
+4ff2b6aabff3d527b33cae671b9655717910121955b04bb7e2f61da559ed8c86
+
+tripo-84 · Saray sandalyesi · Scenario · Tripo p2-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_UomBwTGiLo1jcsojG6m7j7LH/output.glb
+ef25301c8f59ffe35c8223016404b20da56706e16e0cad71f01301b8d80c0dd0
+
+tripo-85 · Theo · Scenario · Tripo p1-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_VUHBvittYYWemXYURpjqsPHD/output.glb
+4180c3f1f945499802e895c039bcd86ddf5d8f12636f68df0191a75bcc4c6f51
+
+tripo-89 · Daktilo · Scenario · Tripo p2-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_WMcpkUSxVJiFkZUAhZFe5sfk/output.glb
+3f9bebd76a00a366528b105e089911d6d90205bf44503319e45f77ab071d27b6
+
+tripo-90 · Meşe fıçısı · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_WUekFRC59JE36pPdYGnABkE1/output.glb
+bc19d1c10ff1ce2ff219b156ce5032aeb978fe6724b61c11f07939dcbef96776
+
+tripo-93 · Seramik vazo · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_XHUWp1L7bCaxCW4veiXTQGum/output.glb
+4f7e22d08526e57be414129166ad043149bf5951bf23aaef4cef3beba0cab33a
+
+tripo-96 · Levi · Scenario · Tripo v3-1-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_YKkPvJh4jHPDfnKoFmkpuXho/output.glb
+87271e3485a11fd13b23decf294b7ad28867487208542ef7352cf1f8925a2ce5
+
+tripo-97 · Kaya parçası · Scenario · Tripo v2-5-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_Yn4bLidfau88DtfBs3aQZ8GA/output.glb
+63fce3dfe0d50d8b9fd807119907d420286e58c56e331ef8989e24498e396982
+
+tripo-98 · Kır traktörü · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_YxA3QKUYF6Gnq4X6pTVUSTKh/output.glb
+40ee6c90c75f4c0ea3ff08bf60da3ad5c83741fc61d2642d952b100c998635df
+
+tripo-100 · Mira · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_aH8t9RWaFwEkCKyFw1kzx7w6/output.glb
+77d4eb9e19af2ed485bdb387b7aec09e5eaf6629de281d848356145027ccba65
+
+tripo-101 · Kargo ünitesi · Scenario · Tripo p2-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_aSmc3vuynxuvC958oTqVC92j/output.glb
+5f2cf42402124c5c7427facc6b3321309ee1b049629d86d55244abe3a76937db
+
+tripo-104 · Kurbağa gezgin · Scenario · Tripo v3-1-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_bfNsYY8FkQVmRaan1X7BPr6F/output.glb
+29e8664b1619a9c2fdd2951cbefe240d56054a812b743b2770c248d7f39a2da1
+
+tripo-105 · Retro kabin · Scenario · Tripo p2-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_bxgKgzWypCUMwx3uoum89c8f/output.glb
+08fd1ab1a1d9f5d96ff96c590d15233183a0628ee0c7da7cbc0f94c30934f7aa
+
+tripo-106 · Keşif modülü · Scenario · Tripo p1-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_c5Pnz4kE3F4fj8M8Lxzy3yAp/output.glb
+5be7638f42a90082214c3228e4c69c02b0589c55084ce3a7a8083e94d25afdd8
+
+tripo-109 · Masal gemisi · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_ci4CL59c4iH8132SaBymx4po/output.glb
+071a66c360cb872e7eed18110a8654f98fbe9b80cab62d9d5e4b05d989601a17
+
+tripo-112 · Kızıl uçak · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_cxUVq4VYMh19rXb91JfhV9f1/output.glb
+ef1678d71e38656e94437cb1d90049a4f410eb8b9a813901883cd88e4f41a5b0
+
+tripo-116 · Oliver · Scenario · Tripo v3-1-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_doccZSsAsUaUWKrNvFnVMKJ2/output.glb
+a84c5414422dacba51b41007051ae6f70644d5c71f878523398a8ca19c2afa36
+
+tripo-118 · Ares · Scenario · Tripo p1-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_e2BKLibFb7CAvGXFpEHHcd8Q/output.glb
+f0b31b5367379765c7cb6f644d227fe38b0ef7791c4c9c8e5c2e299b72b25685
+
+tripo-119 · Okyanus heykeli · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_e71sDaibwVNv9c1LCNGYtQ9K/output.glb
+e6b80c88ae93e1afb306454acb1010d8dcdc2603669c2e0523e0e1704297dccc
+
+tripo-120 · Buz şatosu · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_e7oWdySAMQrUYfsuZhgMxyRS/output.glb
+815da5c7079e7887a78ef61d60fd60b2888f4d8dc66022f0948ed4c94ffec67a
+
+tripo-121 · Retro buzdolabı · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_eGbiUk427ZeES34bzsUuBAhL/output.glb
+66649b8e79c6c683c7289801d49ae24a06d7208d0ad5fe8d8e2dc82567dd018f
+
+tripo-122 · Mantar dost · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_eHMb8zcWEFfb4HVfU5hBEEd9/output.glb
+a2c327922d7e15db787d742067d800b49b881158d40a748715f721518af2024e
+
+tripo-123 · Tarihçi · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_eSmRgxqbSeMoMqWm5dvWim2w/output.glb
+a97d49499879143aa2fa28c54d07287ae6ca99af87c190af0f2ab8d0b42d5e1c
+
+tripo-126 · Ay prensesi · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_ecawy76SCymJthaVd38SvNPT/output.glb
+871a1cc7bbe5ea9605d31f6f9c213696c202c51ace4fedd6114c4535b616ea4d
+
+tripo-128 · Soğuk içecek · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_f4seaKfCANs9S7uR8V8a2Y6g/output.glb
+70e141c18d1a230ac456b2274bf2fde00ede1295eb3d7c24a6a19b9c565d16d2
+
+tripo-130 · Piko · Scenario · Tripo p2-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_fZoeo3fgRcF7dE2coxBCqYTV/output.glb
+0e678dd4434a18e886d3481eca3e1ab25218211585a6a0300a7733a7e275a735
+
+tripo-131 · Tropik palmiye · Scenario · Tripo p1-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_fafYBzPHiAQ1JAfEryrres9E/output.glb
+0d6eb1edf12513ccbcfd0be31eb4c4e4cfa0e54566c48a227c8e1d7981ac234c
+
+tripo-132 · Leo · Scenario · Tripo p1-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_g6n8TKK2KAQBJN7kQCnRWfKC/output.glb
+829fd6340ca25d8c1b4004755dbd810356aa673e693cb53d944f2ced29e61bbf
+
+tripo-133 · Ahşap taht · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_gkHWbAVyMUHg6mUjWKPRyCqs/output.glb
+70d2d620aacc6c0545148d2773a0440acd53b51b07ae3fb91569d4ede2f3c46f
+
+tripo-138 · Ada savaşçısı · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_hsHTk232BDMczKPq9c4w6Rzu/output.glb
+5c0d1a2ee23f97ef14a212068f459bbaa684cd5e7dd0afbdc50ae2287c1a1daa
+
+tripo-141 · Aria · Scenario · Tripo p1-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_iBnXhT82yQQ9iX1g6f8YDDXY/output.glb
+12c7417a7ca57f17f875ffcb523630164eab4d43b9473e3da8e48979e5eeacc2
+
+tripo-143 · Kraliyet tacı · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_iPZmeuJgWV4ySwgR93LoAui8/output.glb
+f473f70b768dc0eb22a12ee437f0509434919ba70c1cf9854b14d3605db6572a
+
+tripo-144 · Antik yüzük · Scenario · Tripo v2-5-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_ieJzNNEmoR88pkN9N1Aw4ZJH/output.glb
+c61d2828b704a7e2b89a82ffd29380c03141bc5e38d4664d0fb68cb8be3e2abc
+
+tripo-145 · Çöl kaşifi · Scenario · Tripo p2-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_in3md75AeDtffS4gGsbWsrBM/output.glb
+f876bd6a6239eaadedcccd4bada0e71e1899cab4954e1b9bccf42522f4953efd
+
+tripo-146 · Taş kuyu · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_irdabrF8GhStJBrjxB6cyANM/output.glb
+0c1f7b2c08eb203e9b9ea4f267531d8c61c7b4a18f660a36e6b54e8f2dd002a0
+
+tripo-148 · Safir kılıç · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_jMMoQzHBA7bpzFP6K1nt5xui/output.glb
+ed1296c9bf7ebe6aab7c5e9465c754862adff8609281fd551a21db34d6cfae88
+
+tripo-151 · Gece kedisi · Scenario · Tripo p2-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_jreyEVk7RGRVwUkJSk8kyZM7/output.glb
+5b940967e4defcc9d66ad24ff8d5166b1f89ff45e8d58af4c54103adf964fb93
+
+tripo-152 · Stella · Scenario · Tripo p2-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_jzV6icMu8Xf6PrC69fc1SwSe/output.glb
+92cdfdfc8a6cf5250df018e8856405f817e35b4d2fed789fd273b98a72bb0f33
+
+tripo-153 · Fennek · Scenario · Tripo p1-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_k7Ahgvt7e14WGTrMM1mG35YS/output.glb
+9754e43ef0dcb2f6fe098dfb9dacd791498c815a666453c153bb8092f2a7f98a
+
+tripo-156 · Eli · Scenario · Tripo p1-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_kwxQDHbhL3KJWeE9kCNiooxr/output.glb
+67ec47d8dc13ffafa97149b24a6c76db45f35f65290cd3f1acf69091549f0b4a
+
+tripo-157 · Kurbağa prens · Scenario · Tripo v3-0-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_kzcANhjm2jHt9AjRc9cicETV/output.glb
+6ba2590650e81bdc3a7f388692349afa84e617f1f507c4439ad0da72f877321d
+
+tripo-160 · Ametist · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_nqVfuhFbnZ6zRdqoJLrRAY4s/output.glb
+20c2803ec33018117126ac9dfb7f79443c87aa52aacb1890c33f5e548ae044c7
+
+tripo-163 · Kanatlı jet · Scenario · Tripo p2-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_oukR5SgLi7UzWSMwuVy9nLvW/output.glb
+4a49cf0bf16f1cb8f337d79d8d9d3fecdafb533acea49df1761cba2c522d56ee
+
+tripo-165 · Yıldız savaşçısı · Scenario · Tripo p1-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_p4UUHxVk5D4GVrvSno9BVq8u/output.glb
+bed832844876d188696da39ace26524fd9d6d82188894b775ae5bbc8274a1524
+
+tripo-167 · Deri botlar · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_pbNjP8utKCotYg8aYUxh25mj/output.glb
+1834d858ff3cfe8c9e44db66d14d231bb838d19af04ed19f9591dfcb24e0f9f6
+
+tripo-169 · Dünya küresi · Scenario · Tripo p2-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_q3cshDHnpAqNiDXEdag8fue9/output.glb
+63c79739fb3362ca76b2d632a89d0f89cfa14fcb41df55efdcf4402cf66c84d6
+
+tripo-170 · Kızıl dev · Scenario · Tripo v3-1-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_qFMnvYHRNymGaCwzfMYkrNXd/output.glb
+6c8c5a8dbf3e68d502c547b3c36a266869e53a101a5ee0f546beb40d86e531cb
+
+tripo-171 · Mekanik kartal · Scenario · Tripo p1-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_qT89HWqzHuSMvNcpBRRSqvTh/output.glb
+101a46960600665f1e2148d0273a7970f7dd85942c64bc7a0bf93cdd238ca600
+
+tripo-173 · Gezgin robot · Scenario · Tripo p1-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_rt7CuZd9mA4Db2nRngajdTZb/output.glb
+2cfab52c2f9b464ca267309685537eb0f6974992ac237e6384b442ed32264164
+
+tripo-174 · Alev · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_s6HUc6AfiQLG7KU2xyQ4pyKr/output.glb
+1f795dc4d363f661a52c275b17ce0b576cc8f226c19d1b929329a9cbb424b74d
+
+tripo-175 · Fildişi boynuz · Scenario · Tripo p2-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_sz6QYRtVNbS39XMV4hWiRCj8/output.glb
+4bc6218f7ca5a8f27136f9a5c5b6016ded01e316d202c94944f3e8ed05c3ac6e
+
+tripo-176 · Kum saati · Scenario · Tripo p2-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_tC1E48k7uP6B9WMaqc9mDjPy/output.glb
+8fd5e7ff3ee81bd5df91b70bd65699181c74805dfabd28a66d1eafa5930e88a9
+
+tripo-181 · Motor · Scenario · Tripo p2-multiview-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_v1KtNwfAWXbjcscxQVixkEKD/output.glb
+3aa4e2686d24a2f340ba5b654d67952d851bfc4b107fc40c16857c25fdbd06c5
+
+tripo-183 · Minyatür atölye · Scenario · Tripo v3-1-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_vP1MjicPiq34ia4KFb2U9wXJ/output.glb
+0946534bdc34a44802500aa58dd509679bc1742ea27770807b0b84e524e221fd
+
+tripo-186 · Yumuşak koltuk · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_wvcFT1NB8JMxgKGRd8LyoSeF/output.glb
+672847ab0b1842acde77e1d9947e6a8aba30c2973c4773dd5ab5e9fd913fe509
+
+tripo-188 · Çift kanat · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_xyRDpvBmjLJKoZtU8utx9gRH/output.glb
+6695720343b20ee12e87a196becbf8aca22463c7b725b42571fae32ef1c6fd57
+
+tripo-189 · Deniz feneri · Scenario · Tripo v2-5-image-to-3d
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_yHFXhAE6HayupPN4mqYR4zfC/output.glb
+0ead5ae57be39490c268bffd06bda846b7863562d751a716e2bad1d4200b6389
+
+Violet · Oyun tabancası · Scenario · Tripo 3.0
+https://huggingface.co/datasets/scenario-labs/3d-collection/blob/main/assets/scenario_asset_8S37Na6DcWHL7DVnu1YCcw2J/output.glb
+cdcf18756d7065d73919599c5f50bc5441289c993d3bcffe033d1a7f67211b80

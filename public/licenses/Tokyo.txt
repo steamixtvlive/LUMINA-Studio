@@ -1,0 +1,5 @@
+Littlest Tokyo — glenatron (Glen Fox)
+https://sketchfab.com/models/94b24a60dc1b48248de50bf087c0f042
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Source and author license embedded in asset.extras of three.js r180 examples/models/gltf/LittlestTokyo.glb.
+LUMİNA Studio: duplicate animation times collapsed, tightly packed accessors normalized.

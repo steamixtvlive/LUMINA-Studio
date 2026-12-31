@@ -1,0 +1,4 @@
+Powered by Poly Haven · https://polyhaven.com/
+Source: https://polyhaven.com/license
+Models and maps: CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+Asset authors and source links are listed in the information panel and exported model. Local GLB files here are repackaged from 1K glTF assets. Thumbnails rendered locally.

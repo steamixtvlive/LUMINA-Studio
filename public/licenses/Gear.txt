@@ -1,0 +1,133 @@
+Oyun için görsel varlıklar · CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+Kaynaklar: Kenney, Quaternius / Touhid-HZ Shooter Asset Library ve Mint.
+# Attribution
+
+All 3D models in this repository are released under the
+**Creative Commons CC0 1.0 Universal** license (public domain) by their
+authors. No attribution is required, but it is always appreciated.
+
+This repository repackages and redistributes the following free asset packs
+(the authors' own distribution channels are linked — support them!):
+
+| Author | Pack | Models | License |
+|---|---|---:|---|
+| Kenney (kenney.nl) | Kenney blaster | 40 | CC0 |
+| Kenney (kenney.nl) | Kenney blocky-characters | 18 | CC0 |
+| Kenney (kenney.nl) | Kenney building | 79 | CC0 |
+| Kenney (kenney.nl) | Kenney car | 50 | CC0 |
+| Kenney (kenney.nl) | Kenney city-commercial | 41 | CC0 |
+| Kenney (kenney.nl) | Kenney city-industrial | 25 | CC0 |
+| Kenney (kenney.nl) | Kenney city-roads | 72 | CC0 |
+| Kenney (kenney.nl) | Kenney city-suburban | 40 | CC0 |
+| Kenney (kenney.nl) | Kenney factory | 143 | CC0 |
+| Kenney (kenney.nl) | Kenney food | 200 | CC0 |
+| Kenney (kenney.nl) | Kenney furniture | 140 | CC0 |
+| Kenney (kenney.nl) | Kenney graveyard | 91 | CC0 |
+| Kenney (kenney.nl) | Kenney mini-characters | 26 | CC0 |
+| Kenney (kenney.nl) | Kenney mini-forest | 22 | CC0 |
+| Kenney (kenney.nl) | Kenney mini-market | 20 | CC0 |
+| Kenney (kenney.nl) | Kenney modular-buildings | 108 | CC0 |
+| Kenney (kenney.nl) | Kenney modular-space | 40 | CC0 |
+| Kenney (kenney.nl) | Kenney nature | 329 | CC0 |
+| Kenney (kenney.nl) | Kenney prototype | 145 | CC0 |
+| Kenney (kenney.nl) | Kenney racing | 112 | CC0 |
+| Kenney (kenney.nl) | Kenney retro-urban | 124 | CC0 |
+| Kenney (kenney.nl) | Kenney space | 153 | CC0 |
+| Kenney (kenney.nl) | Kenney space-station | 97 | CC0 |
+| Kenney (kenney.nl) | Kenney survival | 80 | CC0 |
+| Kenney (kenney.nl) | Kenney toy-car | 157 | CC0 |
+| Kenney (kenney.nl) | Kenney train | 103 | CC0 |
+| Kenney (kenney.nl) | Kenney watercraft | 46 | CC0 |
+| Kenney (kenney.nl) | Kenney weapon | 37 | CC0 |
+| Quaternius (quaternius.com) | Quaternius 150-lowpoly-nature-models | 150 | CC0 |
+| Quaternius (quaternius.com) | Quaternius 50-lowpoly-guns | 55 | CC0 |
+| Quaternius (quaternius.com) | Quaternius Toon Shooter Game Kit | 16 | CC0 |
+| Quaternius (quaternius.com) | Quaternius animated-easy-enemies | 6 | CC0 |
+| Quaternius (quaternius.com) | Quaternius downtowncitymegakit | 153 | CC0 |
+| Quaternius (quaternius.com) | Quaternius lowpoly-animated-monsters | 4 | CC0 |
+| Quaternius (quaternius.com) | Quaternius lowpoly-cars | 7 | CC0 |
+| Quaternius (quaternius.com) | Quaternius lowpoly-modular-street | 25 | CC0 |
+| Quaternius (quaternius.com) | Quaternius lowpoly-robot | 1 | CC0 |
+| Quaternius (quaternius.com) | Quaternius lowpoly-spaceships | 5 | CC0 |
+| Quaternius (quaternius.com) | Quaternius modular-sci-fi-megakit | 189 | CC0 |
+| Quaternius (quaternius.com) | Quaternius sci-fi-essentials-kit | 37 | CC0 |
+| Quaternius (quaternius.com) | Quaternius stylized-nature-megakit | 68 | CC0 |
+| Quaternius (quaternius.com) | Quaternius textured-lowpoly-trees | 45 | CC0 |
+| Quaternius (quaternius.com) | Quaternius universal-base-characters | 10 | CC0 |
+
+**Total: 3,309 models.**
+
+- Kenney assets: https://kenney.nl (also on https://opengameart.org)
+- Quaternius assets: https://quaternius.com (also on https://quaternius.itch.io)
+
+The gallery and viewer code in this repository are released under the MIT
+license. Model previews were rendered headlessly from the actual `.glb` files.
+
+k-weapon-ammo-rocket · Kenney · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/k-weapon-ammo-rocket.glb
+k-weapon-ammo-rocketmodern · Kenney · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/k-weapon-ammo-rocketmodern.glb
+k-weapon-grenade · Kenney · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/k-weapon-grenade.glb
+k-weapon-grenadeflash · Kenney · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/k-weapon-grenadeflash.glb
+k-weapon-grenadesmoke · Kenney · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/k-weapon-grenadesmoke.glb
+k-weapon-grenadevintage · Kenney · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/k-weapon-grenadevintage.glb
+k-weapon-machinegun · Kenney · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/k-weapon-machinegun.glb
+k-weapon-machinegunlauncher · Kenney · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/k-weapon-machinegunlauncher.glb
+k-weapon-rocketlauncher · Kenney · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/k-weapon-rocketlauncher.glb
+k-weapon-rocketlaunchermodern · Kenney · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/k-weapon-rocketlaunchermodern.glb
+k-weapon-rocketlauncherside · Kenney · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/k-weapon-rocketlauncherside.glb
+k-weapon-uzi · Kenney · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/k-weapon-uzi.glb
+k-weapon-uzigold · Kenney · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/k-weapon-uzigold.glb
+q-guns50-assaultrifle-1 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-assaultrifle-1.glb
+q-guns50-assaultrifle-2 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-assaultrifle-2.glb
+q-guns50-assaultrifle-3 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-assaultrifle-3.glb
+q-guns50-assaultrifle-4 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-assaultrifle-4.glb
+q-guns50-assaultrifle-5 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-assaultrifle-5.glb
+q-guns50-assaultrifle2-1 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-assaultrifle2-1.glb
+q-guns50-assaultrifle2-2 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-assaultrifle2-2.glb
+q-guns50-assaultrifle2-3 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-assaultrifle2-3.glb
+q-guns50-assaultrifle2-4 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-assaultrifle2-4.glb
+q-guns50-bullpup-1 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-bullpup-1.glb
+q-guns50-bullpup-2 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-bullpup-2.glb
+q-guns50-bullpup-3 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-bullpup-3.glb
+q-guns50-pistol-1 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-pistol-1.glb
+q-guns50-pistol-2 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-pistol-2.glb
+q-guns50-pistol-3 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-pistol-3.glb
+q-guns50-pistol-4 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-pistol-4.glb
+q-guns50-pistol-5 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-pistol-5.glb
+q-guns50-pistol-6 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-pistol-6.glb
+q-guns50-revolver-1 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-revolver-1.glb
+q-guns50-revolver-2 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-revolver-2.glb
+q-guns50-revolver-3 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-revolver-3.glb
+q-guns50-revolver-4 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-revolver-4.glb
+q-guns50-revolver-5 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-revolver-5.glb
+q-guns50-shotgun-1 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-shotgun-1.glb
+q-guns50-shotgun-2 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-shotgun-2.glb
+q-guns50-shotgun-3 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-shotgun-3.glb
+q-guns50-shotgun-4 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-shotgun-4.glb
+q-guns50-shotgun-sawedoff · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-shotgun-sawedoff.glb
+q-guns50-shotgun-shortstock · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-shotgun-shortstock.glb
+q-guns50-sniperrifle-1 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-sniperrifle-1.glb
+q-guns50-sniperrifle-2 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-sniperrifle-2.glb
+q-guns50-sniperrifle-3 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-sniperrifle-3.glb
+q-guns50-sniperrifle-4 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-sniperrifle-4.glb
+q-guns50-sniperrifle-5 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-sniperrifle-5.glb
+q-guns50-sniperrifle-6 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-sniperrifle-6.glb
+q-guns50-submachinegun-1 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-submachinegun-1.glb
+q-guns50-submachinegun-2 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-submachinegun-2.glb
+q-guns50-submachinegun-3 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-submachinegun-3.glb
+q-guns50-submachinegun-4 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-submachinegun-4.glb
+q-guns50-submachinegun-5 · Quaternius · https://github.com/Touhid-HZ/shooter-asset-library/blob/1009454e3be1490de7e25a14191a3f3248b06a6d/assets/weapons/q-guns50-submachinegun-5.glb
+kit-military-cargo-plane · Mint · https://mint.gg/free-3d-models/military-cargo-plane
+kit-military-surveillance-drone · Mint · https://mint.gg/free-3d-models/military-surveillance-drone
+kit-military-transport-helicopter · Mint · https://mint.gg/free-3d-models/military-transport-helicopter
+kit-black-military-submarine · Mint · https://mint.gg/free-3d-models/black-military-submarine
+kit-military-barracks-building · Mint · https://mint.gg/free-3d-models/military-barracks-building
+kit-military-checkpoint · Mint · https://mint.gg/free-3d-models/military-checkpoint
+kit-army-cargo-truck · Mint · https://mint.gg/free-3d-models/army-cargo-truck
+kit-military-utility-4x4 · Mint · https://mint.gg/free-3d-models/military-utility-4x4
+kit-black-tactical-vest · Mint · https://mint.gg/free-3d-models/black-tactical-vest
+kit-camouflage-army-uniform · Mint · https://mint.gg/free-3d-models/camouflage-army-uniform
+kit-military-combat-helmet · Mint · https://mint.gg/free-3d-models/military-combat-helmet
+kit-military-gas-mask · Mint · https://mint.gg/free-3d-models/military-gas-mask
+kit-military-tactical-backpack · Mint · https://mint.gg/free-3d-models/military-tactical-backpack
+kit-sci-fi-energy-blaster-pistol · Mint · https://mint.gg/free-3d-models/sci-fi-energy-blaster-pistol
+kit-spider-tank-mech · Mint · https://mint.gg/free-3d-models/spider-tank-mech

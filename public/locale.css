@@ -1,0 +1,12 @@
+.langChoice,.audioLocale{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;gap:3px;padding:4px;background:#111a20;border:1px solid #314147;border-radius:30px;line-height:1;vertical-align:middle;font-family:inherit}
+body .langChoice button,body .audioLocale button{display:flex;justify-content:center;align-items:center;min-width:33px;width:auto;padding:0 7px;min-height:28px;height:28px;border-radius:24px;border:0;background:none;color:#b6c3cb;font:700 12px/1 system-ui;cursor:pointer;letter-spacing:.025em;transition:background .2s,color .2s}
+body .langChoice button:hover,body .audioLocale button:hover{color:#fff;background:#304449}
+body .langChoice [aria-pressed=true],body .audioLocale [aria-pressed=true]{background:#74ebc9;color:#0a2520}
+body .audioLocale{display:flex;width:fit-content;margin:22px 0;padding:5px 6px}
+body .audioLocale button{font-size:14px;height:34px;padding:0 14px}
+.audioLocale span{color:#b6c8c6;font-size:13px;font-weight:600;margin:0 12px}
+@media(max-width:1120px){.landing .nav nav{display:none}.landing .nav .langChoice{margin-left:auto;margin-right:14px}}
+@media(max-width:720px){.reading header{flex-wrap:wrap;gap:8px!important}.landing .nav .brand{font-size:16px}.landing .nav .brand img{width:24px}.landing .nav .primary{height:36px;padding:0 10px;font-size:11px}.landing .nav .primary svg{display:none}.landing .nav .langChoice{margin-right:8px}body .langChoice button{min-width:25px;padding:0 4px;font-size:11px;height:23px;min-height:23px}.packtop{flex-wrap:wrap;height:auto!important;gap:6px!important}#app>header .langChoice{display:none}.reading header a:not(.brand){font-size:11px}.reading header a.brand{font-size:15px}.reading header img{width:25px}}
+@media(max-width:365px){.landing .nav .brand img{display:none}.landing .nav .primary{font-size:10px}}
+
+body .langChoice button[aria-pressed=true],body .audioLocale button[aria-pressed=true]{background:#73efca;color:#072720;opacity:1}body .langChoice button[aria-pressed=false]{background:transparent;color:#e4edf4;opacity:1}body .langChoice button,body .audioLocale button{transition:none}

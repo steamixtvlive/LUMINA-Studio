@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.tests/
+*.log
+__pycache__/
+
+
+evidence/
+
+cloudflare-pages-upload/
+public/models/

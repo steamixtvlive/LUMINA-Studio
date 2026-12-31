@@ -1,0 +1,53 @@
+import {chromium} from 'playwright-core'
+import assert from 'node:assert/strict'
+import sharp from 'sharp'
+import {createServer} from 'vite'
+const s=await createServer({server:{host:'127.0.0.1',port:5182,watch:null,hmr:false},logLevel:'error'})
+await s.listen()
+const browser=await chromium.launch({channel:'msedge',args:['--enable-unsafe-swiftshader']})
+try{
+ const p=await browser.newPage({viewport:{width:1370,height:980},reducedMotion:'no-preference'})
+ const url='http://127.0.0.1:5182'
+ const failed=[]
+ p.on('pageerror',e=>failed.push(e.message))
+ p.on('response',r=>{if(r.status()>=400)failed.push(r.url())})
+ const snap=async (name,w)=>sharp(await p.screenshot()).resize(w).jpeg({quality:90}).toFile('evidence/'+name+'.jpg')
+ await p.goto(url+'/',{waitUntil:'networkidle'})
+ assert.equal(await p.locator('#sss details').count(),8)
+ assert.equal(await p.locator('[data-sky=fireflies]').getAttribute('aria-pressed'),'true')
+ assert(await p.locator('.yuletide').isVisible())
+ await p.evaluate(()=>document.querySelector('.flight').getAnimations().forEach(a=>{a.pause();a.currentTime=5400}))
+ await snap('release-home',1030)
+ const faq=await p.locator('#sss summary').allTextContents()
+ await p.locator('.betaBadge').click()
+ assert.equal(await p.locator('#sss details[open]').count(),1)
+ await p.waitForTimeout(750);await snap('release-faq',920)
+ assert(await p.evaluate(()=>!document.body.dispatchEvent(new Event('copy',{bubbles:true,cancelable:true}))&&!document.body.dispatchEvent(new Event('contextmenu',{bubbles:true,cancelable:true}))&&document.querySelector('textarea').dispatchEvent(new Event('copy',{bubbles:true,cancelable:true}))))
+ const links=await p.locator('footer .footInner a[href$=".html"]').evaluateAll(a=>a.map(x=>x.href))
+ for(const link of links){const res=await p.request.get(link);assert.equal(res.status(),200);const body=await res.text();assert(body.includes('/interaction.js'));assert(!/steamixgame|formsubmit/i.test(body))}
+ console.log('links',links.length,'OK')
+ await p.goto(url+'/sss.html')
+ assert.deepEqual(await p.locator('article h2').allTextContents(),faq)
+ await p.locator('#themePicker>button').click();await p.locator('[data-sky="aurora"]').click()
+ await p.setViewportSize({width:390,height:860});await p.goto(url+'/',{waitUntil:'networkidle'})
+ assert.equal(await p.locator('[data-sky=aurora]').getAttribute('aria-pressed'),'true')
+ await p.evaluate(()=>document.querySelector('.flight').getAnimations().forEach(a=>{a.pause();a.currentTime=5400}))
+ await snap('release-phone',390)
+ console.log('mobile width',await p.evaluate(()=>document.documentElement.scrollWidth))
+ await p.setViewportSize({width:1350,height:875})
+ await p.goto(url+'/studio.html?market=blasters.pistol')
+ await p.waitForSelector('.avatarGrid button',{timeout:20000})
+ console.log('pistols',await p.locator('.avatarGrid button').count())
+ assert(await p.locator('.avatarGrid button').count()>=20)
+ await p.locator('.avatarGrid img').evaluateAll(nodes=>Promise.all(nodes.map(el=>el.decode())))
+ await p.waitForTimeout(800)
+ await snap('release-pistols',1050)
+ await p.locator('[data-action="market:blasters.laser"]').click()
+ console.log('laser',await p.locator('.avatarGrid button').count())
+ await p.locator('[data-action="market:blasters.heavy"]').click()
+ console.log('heavy',await p.locator('.avatarGrid button').count())
+ await p.goto(url+'/studio.html?market=cars')
+ await p.waitForSelector('[data-action="add:CarConcept"]')
+ assert.deepEqual(failed,[])
+ console.log('OK')
+}finally{await browser.close();await s.close()}

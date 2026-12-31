@@ -1,0 +1,1950 @@
+[
+ {
+  "key": "aisha_formal",
+  "name": "Aisha",
+  "category": "İnsan",
+  "person": true
+ },
+ {
+  "key": "andre_casual",
+  "name": "Andre",
+  "category": "İnsan",
+  "person": true
+ },
+ {
+  "key": "arjun_smart",
+  "name": "Arjun",
+  "category": "İnsan",
+  "person": true
+ },
+ {
+  "key": "carlos_casual",
+  "name": "Carlos",
+  "category": "İnsan",
+  "person": true
+ },
+ {
+  "key": "ethan_casual",
+  "name": "Ethan",
+  "category": "İnsan",
+  "person": true
+ },
+ {
+  "key": "hannah_casual",
+  "name": "Hannah",
+  "category": "İnsan",
+  "person": true
+ },
+ {
+  "key": "james_formal",
+  "name": "James",
+  "category": "İnsan",
+  "person": true
+ },
+ {
+  "key": "kenji_formal",
+  "name": "Kenji",
+  "category": "İnsan",
+  "person": true
+ },
+ {
+  "key": "leo_smart",
+  "name": "Leo",
+  "category": "İnsan",
+  "person": true
+ },
+ {
+  "key": "luca_smart",
+  "name": "Luca",
+  "category": "İnsan",
+  "person": true
+ },
+ {
+  "key": "marcus_formal",
+  "name": "Marcus",
+  "category": "İnsan",
+  "person": true
+ },
+ {
+  "key": "mei_casual",
+  "name": "Mei",
+  "category": "İnsan",
+  "person": true
+ },
+ {
+  "key": "mia_smart",
+  "name": "Mia",
+  "category": "İnsan",
+  "person": true
+ },
+ {
+  "key": "noah_smart",
+  "name": "Noah",
+  "category": "İnsan",
+  "person": true
+ },
+ {
+  "key": "olivia_smart",
+  "name": "Olivia",
+  "category": "İnsan",
+  "person": true
+ },
+ {
+  "key": "priya_casual",
+  "name": "Priya",
+  "category": "İnsan",
+  "person": true
+ },
+ {
+  "key": "ryan_smart",
+  "name": "Ryan",
+  "category": "İnsan",
+  "person": true
+ },
+ {
+  "key": "sophia_formal",
+  "name": "Sophia",
+  "category": "İnsan",
+  "person": true
+ },
+ {
+  "key": "ph_bar_chair_round_01",
+  "name": "Bar sandalyesi",
+  "category": "Mobilya",
+  "credit": "Dairon Sanchez",
+  "source": "https://polyhaven.com/a/bar_chair_round_01",
+  "poly": true
+ },
+ {
+  "key": "ph_chinese_armchair",
+  "name": "Ahşap kolçaklı",
+  "category": "Mobilya",
+  "credit": "Kirill Sannikov",
+  "source": "https://polyhaven.com/a/chinese_armchair",
+  "poly": true
+ },
+ {
+  "key": "ph_chinese_sofa",
+  "name": "Ahşap kanepe",
+  "category": "Mobilya",
+  "credit": "Kirill Sannikov",
+  "source": "https://polyhaven.com/a/chinese_sofa",
+  "poly": true
+ },
+ {
+  "key": "ph_dining_table",
+  "name": "Yemek masası",
+  "category": "Mobilya",
+  "credit": "Aron Łyczek",
+  "source": "https://polyhaven.com/a/dining_table",
+  "poly": true
+ },
+ {
+  "key": "ph_gothic_coffee_table",
+  "name": "Gotik sehpa",
+  "category": "Mobilya",
+  "credit": "Ulan Cabanilla",
+  "source": "https://polyhaven.com/a/gothic_coffee_table",
+  "poly": true
+ },
+ {
+  "key": "ph_hand_truck",
+  "name": "Yük arabası",
+  "category": "Aksesuar",
+  "credit": "Mutanzom3D",
+  "source": "https://polyhaven.com/a/hand_truck",
+  "poly": true
+ },
+ {
+  "key": "ph_industrial_coffee_table",
+  "name": "Endüstriyel sehpa",
+  "category": "Mobilya",
+  "credit": "Ulan Cabanilla",
+  "source": "https://polyhaven.com/a/industrial_coffee_table",
+  "poly": true
+ },
+ {
+  "key": "ph_large_castle_door",
+  "name": "Kale kapısı",
+  "category": "Bina",
+  "credit": "Tina",
+  "source": "https://polyhaven.com/a/large_castle_door",
+  "poly": true
+ },
+ {
+  "key": "ph_mid_century_lounge_chair",
+  "name": "Dinlenme koltuğu",
+  "category": "Mobilya",
+  "credit": "Kuutti Siitonen",
+  "source": "https://polyhaven.com/a/mid_century_lounge_chair",
+  "poly": true
+ },
+ {
+  "key": "ph_modern_arm_chair_01",
+  "name": "Modern koltuk",
+  "category": "Mobilya",
+  "credit": "Vibrant Nordic",
+  "source": "https://polyhaven.com/a/modern_arm_chair_01",
+  "poly": true
+ },
+ {
+  "key": "ph_modern_coffee_table_01",
+  "name": "Modern sehpa",
+  "category": "Mobilya",
+  "credit": "Amin",
+  "source": "https://polyhaven.com/a/modern_coffee_table_01",
+  "poly": true
+ },
+ {
+  "key": "ph_modern_coffee_table_02",
+  "name": "Oval sehpa",
+  "category": "Mobilya",
+  "credit": "Amin",
+  "source": "https://polyhaven.com/a/modern_coffee_table_02",
+  "poly": true
+ },
+ {
+  "key": "ph_outdoor_table_chair_set_01",
+  "name": "Teras takımı",
+  "category": "Mobilya",
+  "credit": "James Ray Cock",
+  "source": "https://polyhaven.com/a/outdoor_table_chair_set_01",
+  "poly": true
+ },
+ {
+  "key": "ph_painted_wooden_chair_02",
+  "name": "Boyalı sandalye",
+  "category": "Mobilya",
+  "credit": "Kirill Sannikov",
+  "source": "https://polyhaven.com/a/painted_wooden_chair_02",
+  "poly": true
+ },
+ {
+  "key": "ph_portable_generator",
+  "name": "Jeneratör",
+  "category": "Aksesuar",
+  "credit": "James Ray Cock",
+  "source": "https://polyhaven.com/a/portable_generator",
+  "poly": true
+ },
+ {
+  "key": "ph_quiver_tree_01",
+  "name": "Aloe ağacı",
+  "category": "Doğa",
+  "credit": "James Ray Cock · Dario Barresi · Rico Cilliers",
+  "source": "https://polyhaven.com/a/quiver_tree_01",
+  "poly": true
+ },
+ {
+  "key": "ph_sofa_02",
+  "name": "İkili kanepe",
+  "category": "Mobilya",
+  "credit": "Kirill Sannikov",
+  "source": "https://polyhaven.com/a/sofa_02",
+  "poly": true
+ },
+ {
+  "key": "ph_street_lamp_01",
+  "name": "Sokak lambası",
+  "category": "Doğa",
+  "credit": "Josh Dean",
+  "source": "https://polyhaven.com/a/street_lamp_01",
+  "poly": true
+ },
+ {
+  "key": "ph_tree_stump_01",
+  "name": "Ağaç kütüğü",
+  "category": "Doğa",
+  "credit": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/tree_stump_01",
+  "poly": true
+ },
+ {
+  "key": "ph_vintage_cabinet_01",
+  "name": "Klasik dolap",
+  "category": "Mobilya",
+  "credit": "Rico Cilliers",
+  "source": "https://polyhaven.com/a/vintage_cabinet_01",
+  "poly": true
+ },
+ {
+  "key": "ph_wooden_picnic_table",
+  "name": "Piknik masası",
+  "category": "Mobilya",
+  "credit": "Ulan Cabanilla",
+  "source": "https://polyhaven.com/a/wooden_picnic_table",
+  "poly": true
+ },
+ {
+  "key": "ph_alarm_clock_01",
+  "name": "Çalar saat",
+  "category": "Teknoloji",
+  "credit": "Yann Kervran · James Ray Cock",
+  "source": "https://polyhaven.com/a/alarm_clock_01",
+  "poly": true
+ },
+ {
+  "key": "ph_ArmChair_01",
+  "name": "Berjer",
+  "category": "Mobilya",
+  "credit": "Kirill Sannikov",
+  "source": "https://polyhaven.com/a/ArmChair_01",
+  "poly": true
+ },
+ {
+  "key": "ph_BarberShopChair_01",
+  "name": "Berber koltuğu",
+  "category": "Mobilya",
+  "credit": "Fernando Quinn",
+  "source": "https://polyhaven.com/a/BarberShopChair_01",
+  "poly": true
+ },
+ {
+  "key": "ph_barrel_stove",
+  "name": "Soba",
+  "category": "Teknoloji",
+  "credit": "MP",
+  "source": "https://polyhaven.com/a/barrel_stove",
+  "poly": true
+ },
+ {
+  "key": "ph_binoculars",
+  "name": "Dürbün",
+  "category": "Teknoloji",
+  "credit": "Derek Wight",
+  "source": "https://polyhaven.com/a/binoculars",
+  "poly": true
+ },
+ {
+  "key": "ph_boombox",
+  "name": "Radyo",
+  "category": "Teknoloji",
+  "credit": "Thomas Paul Mouilleron",
+  "source": "https://polyhaven.com/a/boombox",
+  "poly": true
+ },
+ {
+  "key": "ph_bunsen_burner",
+  "name": "Laboratuvar ocağı",
+  "category": "Teknoloji",
+  "credit": "BKS",
+  "source": "https://polyhaven.com/a/bunsen_burner",
+  "poly": true
+ },
+ {
+  "key": "ph_Camera_01",
+  "name": "Fotoğraf makinesi",
+  "category": "Teknoloji",
+  "credit": "Rajil Jose Macatangay",
+  "source": "https://polyhaven.com/a/Camera_01",
+  "poly": true
+ },
+ {
+  "key": "ph_CashRegister_01",
+  "name": "Yazar kasa",
+  "category": "Teknoloji",
+  "credit": "Joe Seabuhr",
+  "source": "https://polyhaven.com/a/CashRegister_01",
+  "poly": true
+ },
+ {
+  "key": "ph_cassette_player",
+  "name": "Kasetçalar",
+  "category": "Teknoloji",
+  "credit": "Oday Abuzaeed",
+  "source": "https://polyhaven.com/a/cassette_player",
+  "poly": true
+ },
+ {
+  "key": "ph_ceiling_fan",
+  "name": "Tavan vantilatörü",
+  "category": "Teknoloji",
+  "credit": "Ulan Cabanilla",
+  "source": "https://polyhaven.com/a/ceiling_fan",
+  "poly": true
+ },
+ {
+  "key": "ph_chemistry_set",
+  "name": "Kimya seti",
+  "category": "Teknoloji",
+  "credit": "Jiří Ptáček",
+  "source": "https://polyhaven.com/a/chemistry_set",
+  "poly": true
+ },
+ {
+  "key": "ph_chinese_cabinet",
+  "name": "Çin dolabı",
+  "category": "Mobilya",
+  "credit": "Kirill Sannikov",
+  "source": "https://polyhaven.com/a/chinese_cabinet",
+  "poly": true
+ },
+ {
+  "key": "ph_chinese_commode",
+  "name": "Çin şifonyeri",
+  "category": "Mobilya",
+  "credit": "Kirill Sannikov",
+  "source": "https://polyhaven.com/a/chinese_commode",
+  "poly": true
+ },
+ {
+  "key": "ph_chinese_console_table",
+  "name": "Çin konsolu",
+  "category": "Mobilya",
+  "credit": "Kirill Sannikov",
+  "source": "https://polyhaven.com/a/chinese_console_table",
+  "poly": true
+ },
+ {
+  "key": "ph_chinese_tea_table",
+  "name": "Çay masası",
+  "category": "Mobilya",
+  "credit": "Kirill Sannikov",
+  "source": "https://polyhaven.com/a/chinese_tea_table",
+  "poly": true
+ },
+ {
+  "key": "ph_circuit_board",
+  "name": "Devre kartı",
+  "category": "Teknoloji",
+  "credit": "Benny Weimer",
+  "source": "https://polyhaven.com/a/circuit_board",
+  "poly": true
+ },
+ {
+  "key": "ph_ClassicConsole_01",
+  "name": "Konsol",
+  "category": "Mobilya",
+  "credit": "Kirill Sannikov",
+  "source": "https://polyhaven.com/a/ClassicConsole_01",
+  "poly": true
+ },
+ {
+  "key": "ph_ClassicNightstand_01",
+  "name": "Komodin",
+  "category": "Mobilya",
+  "credit": "Kirill Sannikov",
+  "source": "https://polyhaven.com/a/ClassicNightstand_01",
+  "poly": true
+ },
+ {
+  "key": "ph_classic_laptop",
+  "name": "Dizüstü bilgisayar",
+  "category": "Teknoloji",
+  "credit": "Arrangemonk",
+  "source": "https://polyhaven.com/a/classic_laptop",
+  "poly": true
+ },
+ {
+  "key": "ph_CoffeeCart_01",
+  "name": "Kahve arabası",
+  "category": "Mobilya",
+  "credit": "Joe Seabuhr",
+  "source": "https://polyhaven.com/a/CoffeeCart_01",
+  "poly": true
+ },
+ {
+  "key": "ph_CoffeeTable_01",
+  "name": "Ahşap sehpa",
+  "category": "Mobilya",
+  "credit": "Fernando Quinn",
+  "source": "https://polyhaven.com/a/CoffeeTable_01",
+  "poly": true
+ },
+ {
+  "key": "ph_coffee_table_round_01",
+  "name": "Yuvarlak sehpa",
+  "category": "Mobilya",
+  "credit": "Ulan Cabanilla",
+  "source": "https://polyhaven.com/a/coffee_table_round_01",
+  "poly": true
+ },
+ {
+  "key": "ph_electric_stove",
+  "name": "Elektrikli ocak",
+  "category": "Teknoloji",
+  "credit": "Kuutti Siitonen",
+  "source": "https://polyhaven.com/a/electric_stove",
+  "poly": true
+ },
+ {
+  "key": "ph_filmstrip_projector_8mm",
+  "name": "Film makinesi",
+  "category": "Teknoloji",
+  "credit": "PeterM",
+  "source": "https://polyhaven.com/a/filmstrip_projector_8mm",
+  "poly": true
+ },
+ {
+  "key": "ph_gamepad",
+  "name": "Oyun kumandası",
+  "category": "Teknoloji",
+  "credit": "Josh Dean",
+  "source": "https://polyhaven.com/a/gamepad",
+  "poly": true
+ },
+ {
+  "key": "ph_gaming_console",
+  "name": "Oyun konsolu",
+  "category": "Teknoloji",
+  "credit": "Sean Buckley",
+  "source": "https://polyhaven.com/a/gaming_console",
+  "poly": true
+ },
+ {
+  "key": "ph_GothicBed_01",
+  "name": "Gotik yatak",
+  "category": "Mobilya",
+  "credit": "Kirill Sannikov",
+  "source": "https://polyhaven.com/a/GothicBed_01",
+  "poly": true
+ },
+ {
+  "key": "ph_GothicCabinet_01",
+  "name": "Gotik dolap",
+  "category": "Mobilya",
+  "credit": "Kirill Sannikov",
+  "source": "https://polyhaven.com/a/GothicCabinet_01",
+  "poly": true
+ },
+ {
+  "key": "ph_GothicCommode_01",
+  "name": "Gotik şifonyer",
+  "category": "Mobilya",
+  "credit": "Kirill Sannikov",
+  "source": "https://polyhaven.com/a/GothicCommode_01",
+  "poly": true
+ },
+ {
+  "key": "ph_GreenChair_01",
+  "name": "Yeşil sandalye",
+  "category": "Mobilya",
+  "credit": "Kirill Sannikov",
+  "source": "https://polyhaven.com/a/GreenChair_01",
+  "poly": true
+ },
+ {
+  "key": "ph_magnifying_glass_01",
+  "name": "Büyüteç",
+  "category": "Teknoloji",
+  "credit": "Nazar Borodavka",
+  "source": "https://polyhaven.com/a/magnifying_glass_01",
+  "poly": true
+ },
+ {
+  "key": "ph_Megaphone_01",
+  "name": "Megafon",
+  "category": "Teknoloji",
+  "credit": "Ethan Simon-Law",
+  "source": "https://polyhaven.com/a/Megaphone_01",
+  "poly": true
+ },
+ {
+  "key": "ph_Ottoman_01",
+  "name": "Puf",
+  "category": "Mobilya",
+  "credit": "Caspian Fortune",
+  "source": "https://polyhaven.com/a/Ottoman_01",
+  "poly": true
+ },
+ {
+  "key": "ph_Rockingchair_01",
+  "name": "Sallanan sandalye",
+  "category": "Mobilya",
+  "credit": "Jorge Camacho",
+  "source": "https://polyhaven.com/a/Rockingchair_01",
+  "poly": true
+ },
+ {
+  "key": "ph_SchoolChair_01",
+  "name": "Okul sandalyesi",
+  "category": "Mobilya",
+  "credit": "Ethan Place",
+  "source": "https://polyhaven.com/a/SchoolChair_01",
+  "poly": true
+ },
+ {
+  "key": "ph_SchoolDesk_01",
+  "name": "Okul sırası",
+  "category": "Mobilya",
+  "credit": "Ethan Place",
+  "source": "https://polyhaven.com/a/SchoolDesk_01",
+  "poly": true
+ },
+ {
+  "key": "ph_Sofa_01",
+  "name": "Kumaş kanepe",
+  "category": "Mobilya",
+  "credit": "Kirill Sannikov",
+  "source": "https://polyhaven.com/a/Sofa_01",
+  "poly": true
+ },
+ {
+  "key": "ph_Television_01",
+  "name": "Televizyon",
+  "category": "Teknoloji",
+  "credit": "Gabriel Radić",
+  "source": "https://polyhaven.com/a/Television_01",
+  "poly": true
+ },
+ {
+  "key": "ph_WoodenChair_01",
+  "name": "Ahşap sandalye",
+  "category": "Mobilya",
+  "credit": "Jake Mobley",
+  "source": "https://polyhaven.com/a/WoodenChair_01",
+  "poly": true
+ },
+ {
+  "key": "ph_WoodenTable_02",
+  "name": "Koyu masa",
+  "category": "Mobilya",
+  "credit": "Fran Calvente",
+  "source": "https://polyhaven.com/a/WoodenTable_02",
+  "poly": true
+ },
+ {
+  "key": "ph_WoodenTable_03",
+  "name": "Çalışma masası",
+  "category": "Mobilya",
+  "credit": "Gabriel Radić",
+  "source": "https://polyhaven.com/a/WoodenTable_03",
+  "poly": true
+ },
+ {
+  "key": "ph_adjustable_wrench",
+  "name": "İngiliz anahtarı",
+  "category": "Atölye",
+  "credit": "Mateusz Sadek",
+  "source": "https://polyhaven.com/a/adjustable_wrench",
+  "poly": true
+ },
+ {
+  "key": "ph_american_football",
+  "name": "Amerikan futbolu",
+  "category": "Aksesuar",
+  "credit": "Riley Queen",
+  "source": "https://polyhaven.com/a/american_football",
+  "poly": true
+ },
+ {
+  "key": "ph_anthurium_botany_01",
+  "name": "Antoryum",
+  "category": "Doğa",
+  "credit": "Rob Tuytel · Rico Cilliers",
+  "source": "https://polyhaven.com/a/anthurium_botany_01",
+  "poly": true
+ },
+ {
+  "key": "ph_antique_ceramic_vase_01",
+  "name": "Antika vazo",
+  "category": "Dekor",
+  "credit": "James Ray Cock",
+  "source": "https://polyhaven.com/a/antique_ceramic_vase_01",
+  "poly": true
+ },
+ {
+  "key": "ph_antique_estoc",
+  "name": "Antika kılıç",
+  "category": "Oyun silahı",
+  "credit": "James Ray Cock · Ulan Cabanilla",
+  "source": "https://polyhaven.com/a/antique_estoc",
+  "poly": true
+ },
+ {
+  "key": "ph_antique_katana_01",
+  "name": "Katana",
+  "category": "Oyun silahı",
+  "credit": "Tal Swicegood",
+  "source": "https://polyhaven.com/a/antique_katana_01",
+  "poly": true
+ },
+ {
+  "key": "ph_baseball_01",
+  "name": "Beyzbol topu",
+  "category": "Aksesuar",
+  "credit": "Rico Cilliers",
+  "source": "https://polyhaven.com/a/baseball_01",
+  "poly": true
+ },
+ {
+  "key": "ph_baseball_bat",
+  "name": "Beyzbol sopası",
+  "category": "Aksesuar",
+  "credit": "Enrique Martín",
+  "source": "https://polyhaven.com/a/baseball_bat",
+  "poly": true
+ },
+ {
+  "key": "ph_bench_vice_01",
+  "name": "Mengene",
+  "category": "Atölye",
+  "credit": "Yann Kervran · Antanas Kep",
+  "source": "https://polyhaven.com/a/bench_vice_01",
+  "poly": true
+ },
+ {
+  "key": "ph_bolt_action_rifle_7_62",
+  "name": "Tüfek",
+  "category": "Oyun silahı",
+  "credit": "Mateusz Sadek",
+  "source": "https://polyhaven.com/a/bolt_action_rifle_7_62",
+  "poly": true
+ },
+ {
+  "key": "ph_bolt_cutters_01",
+  "name": "Keski",
+  "category": "Atölye",
+  "credit": "Yann Kervran · Antanas Kep",
+  "source": "https://polyhaven.com/a/bolt_cutters_01",
+  "poly": true
+ },
+ {
+  "key": "ph_brass_blowtorch",
+  "name": "Pürmüz",
+  "category": "Atölye",
+  "credit": "Ulan Cabanilla",
+  "source": "https://polyhaven.com/a/brass_blowtorch",
+  "poly": true
+ },
+ {
+  "key": "ph_brass_diya_lantern",
+  "name": "Kandil",
+  "category": "Aydınlatma",
+  "credit": "Bhargav Kubal",
+  "source": "https://polyhaven.com/a/brass_diya_lantern",
+  "poly": true
+ },
+ {
+  "key": "ph_brass_vase_01",
+  "name": "Pirinç vazo I",
+  "category": "Dekor",
+  "credit": "Rico Cilliers",
+  "source": "https://polyhaven.com/a/brass_vase_01",
+  "poly": true
+ },
+ {
+  "key": "ph_brass_vase_02",
+  "name": "Pirinç vazo II",
+  "category": "Dekor",
+  "credit": "Rico Cilliers",
+  "source": "https://polyhaven.com/a/brass_vase_02",
+  "poly": true
+ },
+ {
+  "key": "ph_brass_vase_03",
+  "name": "Pirinç vazo III",
+  "category": "Dekor",
+  "credit": "Rico Cilliers",
+  "source": "https://polyhaven.com/a/brass_vase_03",
+  "poly": true
+ },
+ {
+  "key": "ph_brass_vase_04",
+  "name": "Pirinç vazo IV",
+  "category": "Dekor",
+  "credit": "Rico Cilliers",
+  "source": "https://polyhaven.com/a/brass_vase_04",
+  "poly": true
+ },
+ {
+  "key": "ph_bronze_ray_statue",
+  "name": "Vatoz heykeli",
+  "category": "Dekor",
+  "credit": "Tina",
+  "source": "https://polyhaven.com/a/bronze_ray_statue",
+  "poly": true
+ },
+ {
+  "key": "ph_bronze_shark_statue",
+  "name": "Köpek balığı",
+  "category": "Dekor",
+  "credit": "Tina",
+  "source": "https://polyhaven.com/a/bronze_shark_statue",
+  "poly": true
+ },
+ {
+  "key": "ph_bronze_whale_statue",
+  "name": "Balina",
+  "category": "Dekor",
+  "credit": "Tina",
+  "source": "https://polyhaven.com/a/bronze_whale_statue",
+  "poly": true
+ },
+ {
+  "key": "ph_bull_head",
+  "name": "Boğa büstü",
+  "category": "Dekor",
+  "credit": "Tina",
+  "source": "https://polyhaven.com/a/bull_head",
+  "poly": true
+ },
+ {
+  "key": "ph_caged_hanging_light",
+  "name": "Kafes lamba",
+  "category": "Aydınlatma",
+  "credit": "Ulan Cabanilla",
+  "source": "https://polyhaven.com/a/caged_hanging_light",
+  "poly": true
+ },
+ {
+  "key": "ph_calathea_orbifolia_01",
+  "name": "Dua çiçeği",
+  "category": "Doğa",
+  "credit": "Rob Tuytel · Rico Cilliers",
+  "source": "https://polyhaven.com/a/calathea_orbifolia_01",
+  "poly": true
+ },
+ {
+  "key": "ph_cannon_01",
+  "name": "Tarihî top",
+  "category": "Oyun silahı",
+  "credit": "Yann Kervran · James Ray Cock",
+  "source": "https://polyhaven.com/a/cannon_01",
+  "poly": true
+ },
+ {
+  "key": "ph_carved_wooden_elephant",
+  "name": "Ahşap fil",
+  "category": "Dekor",
+  "credit": "Greg Zaal",
+  "source": "https://polyhaven.com/a/carved_wooden_elephant",
+  "poly": true
+ },
+ {
+  "key": "ph_ceramic_vase_01",
+  "name": "Seramik vazo I",
+  "category": "Dekor",
+  "credit": "James Ray Cock",
+  "source": "https://polyhaven.com/a/ceramic_vase_01",
+  "poly": true
+ },
+ {
+  "key": "ph_ceramic_vase_02",
+  "name": "Seramik vazo II",
+  "category": "Dekor",
+  "credit": "James Ray Cock",
+  "source": "https://polyhaven.com/a/ceramic_vase_02",
+  "poly": true
+ },
+ {
+  "key": "ph_ceramic_vase_03",
+  "name": "Seramik vazo III",
+  "category": "Dekor",
+  "credit": "James Ray Cock",
+  "source": "https://polyhaven.com/a/ceramic_vase_03",
+  "poly": true
+ },
+ {
+  "key": "ph_ceramic_vase_04",
+  "name": "Seramik vazo IV",
+  "category": "Dekor",
+  "credit": "James Ray Cock",
+  "source": "https://polyhaven.com/a/ceramic_vase_04",
+  "poly": true
+ },
+ {
+  "key": "ph_Chandelier_01",
+  "name": "Avize I",
+  "category": "Aydınlatma",
+  "credit": "Kirill Sannikov",
+  "source": "https://polyhaven.com/a/Chandelier_01",
+  "poly": true
+ },
+ {
+  "key": "ph_Chandelier_02",
+  "name": "Avize II",
+  "category": "Aydınlatma",
+  "credit": "Kirill Sannikov",
+  "source": "https://polyhaven.com/a/Chandelier_02",
+  "poly": true
+ },
+ {
+  "key": "ph_Chandelier_03",
+  "name": "Avize III",
+  "category": "Aydınlatma",
+  "credit": "Kirill Sannikov",
+  "source": "https://polyhaven.com/a/Chandelier_03",
+  "poly": true
+ },
+ {
+  "key": "ph_chinese_chandelier",
+  "name": "Çin avizesi",
+  "category": "Aydınlatma",
+  "credit": "Kirill Sannikov",
+  "source": "https://polyhaven.com/a/chinese_chandelier",
+  "poly": true
+ },
+ {
+  "key": "ph_combination_wrench",
+  "name": "Anahtar",
+  "category": "Atölye",
+  "credit": "BKS",
+  "source": "https://polyhaven.com/a/combination_wrench",
+  "poly": true
+ },
+ {
+  "key": "ph_concrete_cat_statue",
+  "name": "Kedi heykeli",
+  "category": "Dekor",
+  "credit": "Rico Cilliers · Riley Queen",
+  "source": "https://polyhaven.com/a/concrete_cat_statue",
+  "poly": true
+ },
+ {
+  "key": "ph_concrete_road_barrier_02",
+  "name": "Bariyer",
+  "category": "Yol",
+  "credit": "Amal Kumar",
+  "source": "https://polyhaven.com/a/concrete_road_barrier_02",
+  "poly": true
+ },
+ {
+  "key": "ph_covered_car",
+  "name": "Örtülü araç",
+  "category": "Yol",
+  "credit": "MP",
+  "source": "https://polyhaven.com/a/covered_car",
+  "poly": true
+ },
+ {
+  "key": "ph_cross_pein_hammer",
+  "name": "Çekiç",
+  "category": "Atölye",
+  "credit": "Tics",
+  "source": "https://polyhaven.com/a/cross_pein_hammer",
+  "poly": true
+ },
+ {
+  "key": "ph_crowbar_01",
+  "name": "Levye",
+  "category": "Atölye",
+  "credit": "Alexander Otterbeck",
+  "source": "https://polyhaven.com/a/crowbar_01",
+  "poly": true
+ },
+ {
+  "key": "ph_crystalline_iceplant",
+  "name": "Buz çiçeği",
+  "category": "Doğa",
+  "credit": "James Ray Cock · Jenelle van Heerden",
+  "source": "https://polyhaven.com/a/crystalline_iceplant",
+  "poly": true
+ },
+ {
+  "key": "ph_dartboard",
+  "name": "Dart",
+  "category": "Aksesuar",
+  "credit": "Satyaki Mandal",
+  "source": "https://polyhaven.com/a/dartboard",
+  "poly": true
+ },
+ {
+  "key": "ph_dead_quiver_branch_01",
+  "name": "Ağaç dalı",
+  "category": "Doğa",
+  "credit": "Greg Zaal · Jenelle van Heerden",
+  "source": "https://polyhaven.com/a/dead_quiver_branch_01",
+  "poly": true
+ },
+ {
+  "key": "ph_dead_quiver_trunk",
+  "name": "Gövde",
+  "category": "Doğa",
+  "credit": "James Ray Cock · Dario Barresi · Rico Cilliers",
+  "source": "https://polyhaven.com/a/dead_quiver_trunk",
+  "poly": true
+ },
+ {
+  "key": "ph_desk_lamp_arm_01",
+  "name": "Masa lambası",
+  "category": "Aydınlatma",
+  "credit": "Yann Kervran · Kuutti Siitonen",
+  "source": "https://polyhaven.com/a/desk_lamp_arm_01",
+  "poly": true
+ },
+ {
+  "key": "ph_digital_wrist_watch",
+  "name": "Kol saati",
+  "category": "Aksesuar",
+  "credit": "Adrian C",
+  "source": "https://polyhaven.com/a/digital_wrist_watch",
+  "poly": true
+ },
+ {
+  "key": "ph_dirty_football",
+  "name": "Eski top",
+  "category": "Aksesuar",
+  "credit": "Rohit Seervi",
+  "source": "https://polyhaven.com/a/dirty_football",
+  "poly": true
+ },
+ {
+  "key": "ph_Drill_01",
+  "name": "Matkap",
+  "category": "Atölye",
+  "credit": "Fernando Quinn",
+  "source": "https://polyhaven.com/a/Drill_01",
+  "poly": true
+ },
+ {
+  "key": "ph_dry_branches_medium_01",
+  "name": "Kuru dallar",
+  "category": "Doğa",
+  "credit": "Rico Cilliers",
+  "source": "https://polyhaven.com/a/dry_branches_medium_01",
+  "poly": true
+ },
+ {
+  "key": "ph_dustpan",
+  "name": "Faraş",
+  "category": "Atölye",
+  "credit": "Balen",
+  "source": "https://polyhaven.com/a/dustpan",
+  "poly": true
+ },
+ {
+  "key": "ph_exterior_aircon_unit",
+  "name": "Klima",
+  "category": "Bina",
+  "credit": "Monsta3D",
+  "source": "https://polyhaven.com/a/exterior_aircon_unit",
+  "poly": true
+ },
+ {
+  "key": "ph_fancy_picture_frame_02",
+  "name": "Çerçeve",
+  "category": "Dekor",
+  "credit": "Rob Tuytel · Rico Cilliers",
+  "source": "https://polyhaven.com/a/fancy_picture_frame_02",
+  "poly": true
+ },
+ {
+  "key": "ph_fern_02",
+  "name": "Eğrelti",
+  "category": "Doğa",
+  "credit": "Rob Tuytel · Rico Cilliers",
+  "source": "https://polyhaven.com/a/fern_02",
+  "poly": true
+ },
+ {
+  "key": "ph_fire_alarm",
+  "name": "Yangın alarmı",
+  "category": "Bina",
+  "credit": "Slinc",
+  "source": "https://polyhaven.com/a/fire_alarm",
+  "poly": true
+ },
+ {
+  "key": "ph_fishermans_hat",
+  "name": "Şapka",
+  "category": "Aksesuar",
+  "credit": "PierreB3D",
+  "source": "https://polyhaven.com/a/fishermans_hat",
+  "poly": true
+ },
+ {
+  "key": "ph_flathead_screwdriver",
+  "name": "Tornavida",
+  "category": "Atölye",
+  "credit": "Dylan Detwiller",
+  "source": "https://polyhaven.com/a/flathead_screwdriver",
+  "poly": true
+ },
+ {
+  "key": "ph_flower_empodium",
+  "name": "Empodyum",
+  "category": "Doğa",
+  "credit": "Jenelle van Heerden · Rico Cilliers",
+  "source": "https://polyhaven.com/a/flower_empodium",
+  "poly": true
+ },
+ {
+  "key": "ph_flower_gazania",
+  "name": "Gazanya",
+  "category": "Doğa",
+  "credit": "James Ray Cock · Jenelle van Heerden",
+  "source": "https://polyhaven.com/a/flower_gazania",
+  "poly": true
+ },
+ {
+  "key": "ph_flower_ursinia",
+  "name": "Ursinya",
+  "category": "Doğa",
+  "credit": "Jenelle van Heerden · Rico Cilliers",
+  "source": "https://polyhaven.com/a/flower_ursinia",
+  "poly": true
+ },
+ {
+  "key": "ph_football",
+  "name": "Futbol topu",
+  "category": "Aksesuar",
+  "credit": "Amal Kumar",
+  "source": "https://polyhaven.com/a/football",
+  "poly": true
+ },
+ {
+  "key": "ph_garden_gloves_01",
+  "name": "Eldiven",
+  "category": "Aksesuar",
+  "credit": "Satyaki Mandal",
+  "source": "https://polyhaven.com/a/garden_gloves_01",
+  "poly": true
+ },
+ {
+  "key": "ph_garden_gnome",
+  "name": "Bahçe cücesi",
+  "category": "Dekor",
+  "credit": "Bhargav Kubal",
+  "source": "https://polyhaven.com/a/garden_gnome",
+  "poly": true
+ },
+ {
+  "key": "ph_garden_hose_wall_mounted_01",
+  "name": "Bahçe hortumu",
+  "category": "Atölye",
+  "credit": "Kuutti Siitonen",
+  "source": "https://polyhaven.com/a/garden_hose_wall_mounted_01",
+  "poly": true
+ },
+ {
+  "key": "ph_garden_sprinkler_01",
+  "name": "Fıskiye",
+  "category": "Atölye",
+  "credit": "Amal Kumar",
+  "source": "https://polyhaven.com/a/garden_sprinkler_01",
+  "poly": true
+ },
+ {
+  "key": "ph_gothic_statue",
+  "name": "Gotik heykel",
+  "category": "Dekor",
+  "credit": "Benny Weimer",
+  "source": "https://polyhaven.com/a/gothic_statue",
+  "poly": true
+ },
+ {
+  "key": "ph_handsaw_wood",
+  "name": "Testere",
+  "category": "Atölye",
+  "credit": "Konrad Szałankiewicz",
+  "source": "https://polyhaven.com/a/handsaw_wood",
+  "poly": true
+ },
+ {
+  "key": "ph_hand_plane_no4",
+  "name": "Rende",
+  "category": "Atölye",
+  "credit": "Satyaki Mandal",
+  "source": "https://polyhaven.com/a/hand_plane_no4",
+  "poly": true
+ },
+ {
+  "key": "ph_hanging_industrial_lamp",
+  "name": "Sarkıt",
+  "category": "Aydınlatma",
+  "credit": "Kuutti Siitonen",
+  "source": "https://polyhaven.com/a/hanging_industrial_lamp",
+  "poly": true
+ },
+ {
+  "key": "ph_hanging_picture_frame_01",
+  "name": "Asılı çerçeve",
+  "category": "Dekor",
+  "credit": "James Ray Cock",
+  "source": "https://polyhaven.com/a/hanging_picture_frame_01",
+  "poly": true
+ },
+ {
+  "key": "ph_horse_head",
+  "name": "At büstü",
+  "category": "Dekor",
+  "credit": "Tina",
+  "source": "https://polyhaven.com/a/horse_head",
+  "poly": true
+ },
+ {
+  "key": "ph_horse_statue_01",
+  "name": "At heykeli",
+  "category": "Dekor",
+  "credit": "Rico Cilliers",
+  "source": "https://polyhaven.com/a/horse_statue_01",
+  "poly": true
+ },
+ {
+  "key": "ph_industrial_caged_sconce",
+  "name": "Kafes aplik",
+  "category": "Aydınlatma",
+  "credit": "Ulan Cabanilla",
+  "source": "https://polyhaven.com/a/industrial_caged_sconce",
+  "poly": true
+ },
+ {
+  "key": "ph_industrial_microscope",
+  "name": "Mikroskop",
+  "category": "Teknoloji",
+  "credit": "Lukas Walzer",
+  "source": "https://polyhaven.com/a/industrial_microscope",
+  "poly": true
+ },
+ {
+  "key": "ph_industrial_pipe_lamp",
+  "name": "Boru lamba",
+  "category": "Aydınlatma",
+  "credit": "Mateusz Sadek",
+  "source": "https://polyhaven.com/a/industrial_pipe_lamp",
+  "poly": true
+ },
+ {
+  "key": "ph_industrial_wall_lamp",
+  "name": "Duvar lambası",
+  "category": "Aydınlatma",
+  "credit": "Kuutti Siitonen",
+  "source": "https://polyhaven.com/a/industrial_wall_lamp",
+  "poly": true
+ },
+ {
+  "key": "ph_industrial_wall_sconce",
+  "name": "Metal aplik",
+  "category": "Aydınlatma",
+  "credit": "Ulan Cabanilla",
+  "source": "https://polyhaven.com/a/industrial_wall_sconce",
+  "poly": true
+ },
+ {
+  "key": "ph_kite_shield",
+  "name": "Kalkan",
+  "category": "Oyun silahı",
+  "credit": "Ulan Cabanilla",
+  "source": "https://polyhaven.com/a/kite_shield",
+  "poly": true
+ },
+ {
+  "key": "ph_ladder_sectioned_01",
+  "name": "Merdiven",
+  "category": "Atölye",
+  "credit": "MP",
+  "source": "https://polyhaven.com/a/ladder_sectioned_01",
+  "poly": true
+ },
+ {
+  "key": "ph_lambis_shell",
+  "name": "Deniz kabuğu",
+  "category": "Dekor",
+  "credit": "Kuutti Siitonen",
+  "source": "https://polyhaven.com/a/lambis_shell",
+  "poly": true
+ },
+ {
+  "key": "ph_Lantern_01",
+  "name": "Fener",
+  "category": "Aydınlatma",
+  "credit": "Rajil Jose Macatangay",
+  "source": "https://polyhaven.com/a/Lantern_01",
+  "poly": true
+ },
+ {
+  "key": "ph_lantern_chandelier_01",
+  "name": "Fener avize",
+  "category": "Aydınlatma",
+  "credit": "Kirill Sannikov",
+  "source": "https://polyhaven.com/a/lantern_chandelier_01",
+  "poly": true
+ },
+ {
+  "key": "ph_large_iron_gate",
+  "name": "Demir kapı",
+  "category": "Bina",
+  "credit": "Josh Dean",
+  "source": "https://polyhaven.com/a/large_iron_gate",
+  "poly": true
+ },
+ {
+  "key": "ph_lateral_sea_marker",
+  "name": "Deniz işareti",
+  "category": "Yol",
+  "credit": "James Ray Cock · Kuutti Siitonen",
+  "source": "https://polyhaven.com/a/lateral_sea_marker",
+  "poly": true
+ },
+ {
+  "key": "ph_lifebuoy",
+  "name": "Can simidi",
+  "category": "Yol",
+  "credit": "Hank Kaamura",
+  "source": "https://polyhaven.com/a/lifebuoy",
+  "poly": true
+ },
+ {
+  "key": "ph_life_jacket",
+  "name": "Can yeleği",
+  "category": "Aksesuar",
+  "credit": "PierreB3D",
+  "source": "https://polyhaven.com/a/life_jacket",
+  "poly": true
+ },
+ {
+  "key": "ph_lightbulb_01",
+  "name": "Ampul",
+  "category": "Aydınlatma",
+  "credit": "Josh Dean",
+  "source": "https://polyhaven.com/a/lightbulb_01",
+  "poly": true
+ },
+ {
+  "key": "ph_lightbulb_led",
+  "name": "LED ampul",
+  "category": "Aydınlatma",
+  "credit": "Josh Dean",
+  "source": "https://polyhaven.com/a/lightbulb_led",
+  "poly": true
+ },
+ {
+  "key": "ph_mantel_clock_01",
+  "name": "Şömine saati",
+  "category": "Teknoloji",
+  "credit": "Yann Kervran · Rico Cilliers",
+  "source": "https://polyhaven.com/a/mantel_clock_01",
+  "poly": true
+ },
+ {
+  "key": "ph_measuring_tape_01",
+  "name": "Şerit metre",
+  "category": "Atölye",
+  "credit": "Kuutti Siitonen",
+  "source": "https://polyhaven.com/a/measuring_tape_01",
+  "poly": true
+ },
+ {
+  "key": "ph_medical_box",
+  "name": "Sağlık çantası",
+  "category": "Aksesuar",
+  "credit": "Ulan Cabanilla",
+  "source": "https://polyhaven.com/a/medical_box",
+  "poly": true
+ },
+ {
+  "key": "ph_metal_detector",
+  "name": "Dedektör",
+  "category": "Atölye",
+  "credit": "Kuutti Siitonen",
+  "source": "https://polyhaven.com/a/metal_detector",
+  "poly": true
+ },
+ {
+  "key": "ph_metal_toolbox",
+  "name": "Alet çantası",
+  "category": "Atölye",
+  "credit": "Mateusz Sadek",
+  "source": "https://polyhaven.com/a/metal_toolbox",
+  "poly": true
+ },
+ {
+  "key": "ph_metal_tool_chest",
+  "name": "Takım sandığı",
+  "category": "Atölye",
+  "credit": "Yann Kervran · John Hutcheson",
+  "source": "https://polyhaven.com/a/metal_tool_chest",
+  "poly": true
+ },
+ {
+  "key": "ph_modern_ceiling_lamp_01",
+  "name": "Tavan lambası",
+  "category": "Aydınlatma",
+  "credit": "James Ray Cock",
+  "source": "https://polyhaven.com/a/modern_ceiling_lamp_01",
+  "poly": true
+ },
+ {
+  "key": "ph_modular_fire_escape",
+  "name": "Yangın merdiveni",
+  "category": "Bina",
+  "credit": "Juniix",
+  "source": "https://polyhaven.com/a/modular_fire_escape",
+  "poly": true
+ },
+ {
+  "key": "ph_modular_industrial_pipes_01",
+  "name": "Sanayi boruları",
+  "category": "Bina",
+  "credit": "Jorge Camacho",
+  "source": "https://polyhaven.com/a/modular_industrial_pipes_01",
+  "poly": true
+ },
+ {
+  "key": "ph_moon_rock_01",
+  "name": "Ay taşı I",
+  "category": "Doğa",
+  "credit": "Greg Zaal · Rico Cilliers · Jenelle van Heerden · Dario Barresi",
+  "source": "https://polyhaven.com/a/moon_rock_01",
+  "poly": true
+ },
+ {
+  "key": "ph_moon_rock_02",
+  "name": "Ay taşı II",
+  "category": "Doğa",
+  "credit": "Rico Cilliers · Greg Zaal · Jenelle van Heerden",
+  "source": "https://polyhaven.com/a/moon_rock_02",
+  "poly": true
+ },
+ {
+  "key": "ph_moon_rock_03",
+  "name": "Ay taşı III",
+  "category": "Doğa",
+  "credit": "Greg Zaal · Rico Cilliers · Jenelle van Heerden",
+  "source": "https://polyhaven.com/a/moon_rock_03",
+  "poly": true
+ },
+ {
+  "key": "ph_moon_rock_04",
+  "name": "Ay taşı IV",
+  "category": "Doğa",
+  "credit": "Greg Zaal · Rico Cilliers · Jenelle van Heerden",
+  "source": "https://polyhaven.com/a/moon_rock_04",
+  "poly": true
+ },
+ {
+  "key": "ph_mounted_fluorescent_lights",
+  "name": "Floresan",
+  "category": "Aydınlatma",
+  "credit": "Ulan Cabanilla",
+  "source": "https://polyhaven.com/a/mounted_fluorescent_lights",
+  "poly": true
+ },
+ {
+  "key": "ph_ocean_buoy",
+  "name": "Şamandıra",
+  "category": "Yol",
+  "credit": "Mateusz Sadek",
+  "source": "https://polyhaven.com/a/ocean_buoy",
+  "poly": true
+ },
+ {
+  "key": "ph_old_drill_press",
+  "name": "Sütunlu matkap",
+  "category": "Atölye",
+  "credit": "Harsh Vardhan Singh",
+  "source": "https://polyhaven.com/a/old_drill_press",
+  "poly": true
+ },
+ {
+  "key": "ph_old_gas_mask",
+  "name": "Maske",
+  "category": "Aksesuar",
+  "credit": "Michał Wiśniewski",
+  "source": "https://polyhaven.com/a/old_gas_mask",
+  "poly": true
+ },
+ {
+  "key": "ph_old_tyre",
+  "name": "Lastik",
+  "category": "Yol",
+  "credit": "MP",
+  "source": "https://polyhaven.com/a/old_tyre",
+  "poly": true
+ },
+ {
+  "key": "ph_ornate_medieval_dagger",
+  "name": "İşlemeli hançer",
+  "category": "Oyun silahı",
+  "credit": "Sofia Pahaoja",
+  "source": "https://polyhaven.com/a/ornate_medieval_dagger",
+  "poly": true
+ },
+ {
+  "key": "ph_ornate_medieval_mace",
+  "name": "Gürz",
+  "category": "Oyun silahı",
+  "credit": "Ulan Cabanilla",
+  "source": "https://polyhaven.com/a/ornate_medieval_mace",
+  "poly": true
+ },
+ {
+  "key": "ph_ornate_war_hammer",
+  "name": "Savaş çekici",
+  "category": "Oyun silahı",
+  "credit": "James Ray Cock · Ulan Cabanilla",
+  "source": "https://polyhaven.com/a/ornate_war_hammer",
+  "poly": true
+ },
+ {
+  "key": "ph_pipe_wrench",
+  "name": "Boru anahtarı",
+  "category": "Atölye",
+  "credit": "Will Evarts",
+  "source": "https://polyhaven.com/a/pipe_wrench",
+  "poly": true
+ },
+ {
+  "key": "ph_pocket_watch",
+  "name": "Cep saati",
+  "category": "Aksesuar",
+  "credit": "PierreB3D",
+  "source": "https://polyhaven.com/a/pocket_watch",
+  "poly": true
+ },
+ {
+  "key": "ph_portable_cassette_player",
+  "name": "Taşınabilir kasetçalar",
+  "category": "Teknoloji",
+  "credit": "Mateusz Sadek",
+  "source": "https://polyhaven.com/a/portable_cassette_player",
+  "poly": true
+ },
+ {
+  "key": "ph_portable_searchlight",
+  "name": "Projektör",
+  "category": "Aydınlatma",
+  "credit": "Elijah Cragg",
+  "source": "https://polyhaven.com/a/portable_searchlight",
+  "poly": true
+ },
+ {
+  "key": "ph_potted_plant_04",
+  "name": "Saksı bitkisi",
+  "category": "Doğa",
+  "credit": "James Ray Cock",
+  "source": "https://polyhaven.com/a/potted_plant_04",
+  "poly": true
+ },
+ {
+  "key": "ph_power_box_01",
+  "name": "Elektrik panosu",
+  "category": "Bina",
+  "credit": "Rico Cilliers · Yann Kervran",
+  "source": "https://polyhaven.com/a/power_box_01",
+  "poly": true
+ },
+ {
+  "key": "ph_projector_screen",
+  "name": "Perde",
+  "category": "Teknoloji",
+  "credit": "PeterM",
+  "source": "https://polyhaven.com/a/projector_screen",
+  "poly": true
+ },
+ {
+  "key": "ph_retro_multimeter",
+  "name": "Ölçü aleti",
+  "category": "Teknoloji",
+  "credit": "elli moeller",
+  "source": "https://polyhaven.com/a/retro_multimeter",
+  "poly": true
+ },
+ {
+  "key": "ph_rock_07",
+  "name": "Yassı taş",
+  "category": "Doğa",
+  "credit": "Jenelle van Heerden",
+  "source": "https://polyhaven.com/a/rock_07",
+  "poly": true
+ },
+ {
+  "key": "ph_rock_09",
+  "name": "Kaya",
+  "category": "Doğa",
+  "credit": "Jenelle van Heerden",
+  "source": "https://polyhaven.com/a/rock_09",
+  "poly": true
+ },
+ {
+  "key": "ph_rock_face_01",
+  "name": "Kayalık",
+  "category": "Doğa",
+  "credit": "Dario Barresi",
+  "source": "https://polyhaven.com/a/rock_face_01",
+  "poly": true
+ },
+ {
+  "key": "ph_rock_face_02",
+  "name": "Taş duvar",
+  "category": "Doğa",
+  "credit": "Dario Barresi · Rico Cilliers",
+  "source": "https://polyhaven.com/a/rock_face_02",
+  "poly": true
+ },
+ {
+  "key": "ph_round_spectacles",
+  "name": "Yuvarlak gözlük",
+  "category": "Aksesuar",
+  "credit": "Sean Buckley",
+  "source": "https://polyhaven.com/a/round_spectacles",
+  "poly": true
+ },
+ {
+  "key": "ph_rubber_boots",
+  "name": "Çizmeler",
+  "category": "Aksesuar",
+  "credit": "L",
+  "source": "https://polyhaven.com/a/rubber_boots",
+  "poly": true
+ },
+ {
+  "key": "ph_rubber_duck_toy",
+  "name": "Oyuncak ördek",
+  "category": "Aksesuar",
+  "credit": "Plat251",
+  "source": "https://polyhaven.com/a/rubber_duck_toy",
+  "poly": true
+ },
+ {
+  "key": "ph_rusted_wheel_rim_01",
+  "name": "Jant I",
+  "category": "Yol",
+  "credit": "John Hutcheson",
+  "source": "https://polyhaven.com/a/rusted_wheel_rim_01",
+  "poly": true
+ },
+ {
+  "key": "ph_seadogs_compass",
+  "name": "Pusula",
+  "category": "Aksesuar",
+  "credit": "Benny Weimer",
+  "source": "https://polyhaven.com/a/seadogs_compass",
+  "poly": true
+ },
+ {
+  "key": "ph_security_camera_01",
+  "name": "Kamera I",
+  "category": "Bina",
+  "credit": "Alexander Otterbeck · Yann Kervran",
+  "source": "https://polyhaven.com/a/security_camera_01",
+  "poly": true
+ },
+ {
+  "key": "ph_security_camera_02",
+  "name": "Kamera II",
+  "category": "Bina",
+  "credit": "Garrison Gager · Yann Kervran",
+  "source": "https://polyhaven.com/a/security_camera_02",
+  "poly": true
+ },
+ {
+  "key": "ph_security_light",
+  "name": "Güvenlik lambası",
+  "category": "Aydınlatma",
+  "credit": "Maximilian Schuster",
+  "source": "https://polyhaven.com/a/security_light",
+  "poly": true
+ },
+ {
+  "key": "ph_service_pistol",
+  "name": "Tabanca",
+  "category": "Oyun silahı",
+  "credit": "Mateusz Sadek",
+  "source": "https://polyhaven.com/a/service_pistol",
+  "poly": true
+ },
+ {
+  "key": "ph_shrub_03",
+  "name": "Çalı",
+  "category": "Doğa",
+  "credit": "Rico Cilliers",
+  "source": "https://polyhaven.com/a/shrub_03",
+  "poly": true
+ },
+ {
+  "key": "ph_shrub_sorrel_01",
+  "name": "Kuzukulağı",
+  "category": "Doğa",
+  "credit": "Rico Cilliers",
+  "source": "https://polyhaven.com/a/shrub_sorrel_01",
+  "poly": true
+ },
+ {
+  "key": "ph_signal_flashlight",
+  "name": "Sinyal feneri",
+  "category": "Aydınlatma",
+  "credit": "Jiří Ptáček",
+  "source": "https://polyhaven.com/a/signal_flashlight",
+  "poly": true
+ },
+ {
+  "key": "ph_stone_fire_pit",
+  "name": "Ateş çukuru",
+  "category": "Bina",
+  "credit": "Sebastian Platen",
+  "source": "https://polyhaven.com/a/stone_fire_pit",
+  "poly": true
+ },
+ {
+  "key": "ph_sungka_board",
+  "name": "Sungka",
+  "category": "Aksesuar",
+  "credit": "Ulan Cabanilla",
+  "source": "https://polyhaven.com/a/sungka_board",
+  "poly": true
+ },
+ {
+  "key": "ph_Ukulele_01",
+  "name": "Ukulele",
+  "category": "Aksesuar",
+  "credit": "Joseph Burgan",
+  "source": "https://polyhaven.com/a/Ukulele_01",
+  "poly": true
+ },
+ {
+  "key": "ph_utility_box_01",
+  "name": "Dağıtım kutusu I",
+  "category": "Bina",
+  "credit": "James Ray Cock",
+  "source": "https://polyhaven.com/a/utility_box_01",
+  "poly": true
+ },
+ {
+  "key": "ph_utility_box_02",
+  "name": "Dağıtım kutusu II",
+  "category": "Bina",
+  "credit": "James Ray Cock",
+  "source": "https://polyhaven.com/a/utility_box_02",
+  "poly": true
+ },
+ {
+  "key": "ph_vintage_crutches_01",
+  "name": "Koltuk değneği",
+  "category": "Aksesuar",
+  "credit": "James Ray Cock",
+  "source": "https://polyhaven.com/a/vintage_crutches_01",
+  "poly": true
+ },
+ {
+  "key": "ph_vintage_pocket_watch",
+  "name": "Antika saat",
+  "category": "Aksesuar",
+  "credit": "Tal Swicegood",
+  "source": "https://polyhaven.com/a/vintage_pocket_watch",
+  "poly": true
+ },
+ {
+  "key": "ph_vintage_suitcase",
+  "name": "Valiz",
+  "category": "Aksesuar",
+  "credit": "Maximilian Schuster",
+  "source": "https://polyhaven.com/a/vintage_suitcase",
+  "poly": true
+ },
+ {
+  "key": "ph_water_manhole_cover",
+  "name": "Rögar kapağı",
+  "category": "Yol",
+  "credit": "Raunox",
+  "source": "https://polyhaven.com/a/water_manhole_cover",
+  "poly": true
+ },
+ {
+  "key": "ph_wheelchair_01",
+  "name": "Tekerlekli sandalye",
+  "category": "Aksesuar",
+  "credit": "Garreth Dean",
+  "source": "https://polyhaven.com/a/wheelchair_01",
+  "poly": true
+ },
+ {
+  "key": "ph_wooden_handle_saber",
+  "name": "Süvari kılıcı",
+  "category": "Oyun silahı",
+  "credit": "Ulan Cabanilla",
+  "source": "https://polyhaven.com/a/wooden_handle_saber",
+  "poly": true
+ },
+ {
+  "key": "ph_brass_goblets",
+  "name": "Kadeh",
+  "category": "Yiyecek",
+  "credit": "Tina",
+  "source": "https://polyhaven.com/a/brass_goblets",
+  "poly": true
+ },
+ {
+  "key": "ph_brass_pan_01",
+  "name": "Tava",
+  "category": "Yiyecek",
+  "credit": "Rico Cilliers",
+  "source": "https://polyhaven.com/a/brass_pan_01",
+  "poly": true
+ },
+ {
+  "key": "ph_brass_pot_01",
+  "name": "Pirinç tencere",
+  "category": "Yiyecek",
+  "credit": "Rico Cilliers",
+  "source": "https://polyhaven.com/a/brass_pot_01",
+  "poly": true
+ },
+ {
+  "key": "ph_brass_pot_02",
+  "name": "Bakır tencere",
+  "category": "Yiyecek",
+  "credit": "Rico Cilliers",
+  "source": "https://polyhaven.com/a/brass_pot_02",
+  "poly": true
+ },
+ {
+  "key": "ph_carrot_cake",
+  "name": "Havuçlu kek",
+  "category": "Yiyecek",
+  "credit": "Greg Zaal · James Ray Cock",
+  "source": "https://polyhaven.com/a/carrot_cake",
+  "poly": true
+ },
+ {
+  "key": "ph_carved_wooden_plate",
+  "name": "Ahşap tabak",
+  "category": "Yiyecek",
+  "credit": "Jan Martens",
+  "source": "https://polyhaven.com/a/carved_wooden_plate",
+  "poly": true
+ },
+ {
+  "key": "ph_ceramic_pot",
+  "name": "Seramik kap",
+  "category": "Yiyecek",
+  "credit": "Aron Łyczek",
+  "source": "https://polyhaven.com/a/ceramic_pot",
+  "poly": true
+ },
+ {
+  "key": "ph_croissant",
+  "name": "Kruvasan",
+  "category": "Yiyecek",
+  "credit": "Greg Zaal · Dario Barresi",
+  "source": "https://polyhaven.com/a/croissant",
+  "poly": true
+ },
+ {
+  "key": "ph_food_apple_01",
+  "name": "Elma",
+  "category": "Yiyecek",
+  "credit": "Oliver Harries",
+  "source": "https://polyhaven.com/a/food_apple_01",
+  "poly": true
+ },
+ {
+  "key": "ph_food_avocado_01",
+  "name": "Avokado",
+  "category": "Yiyecek",
+  "credit": "Oliver Harries",
+  "source": "https://polyhaven.com/a/food_avocado_01",
+  "poly": true
+ },
+ {
+  "key": "ph_food_ginger_01",
+  "name": "Zencefil",
+  "category": "Yiyecek",
+  "credit": "Oliver Harries",
+  "source": "https://polyhaven.com/a/food_ginger_01",
+  "poly": true
+ },
+ {
+  "key": "ph_food_kiwi_01",
+  "name": "Kivi",
+  "category": "Yiyecek",
+  "credit": "Oliver Harries",
+  "source": "https://polyhaven.com/a/food_kiwi_01",
+  "poly": true
+ },
+ {
+  "key": "ph_food_lime_01",
+  "name": "Limon",
+  "category": "Yiyecek",
+  "credit": "Oliver Harries",
+  "source": "https://polyhaven.com/a/food_lime_01",
+  "poly": true
+ },
+ {
+  "key": "ph_food_lychee_01",
+  "name": "Liçi",
+  "category": "Yiyecek",
+  "credit": "Oliver Harries",
+  "source": "https://polyhaven.com/a/food_lychee_01",
+  "poly": true
+ },
+ {
+  "key": "ph_food_pears_asian_01",
+  "name": "Armut",
+  "category": "Yiyecek",
+  "credit": "Amal Kumar",
+  "source": "https://polyhaven.com/a/food_pears_asian_01",
+  "poly": true
+ },
+ {
+  "key": "ph_food_pomegranate_01",
+  "name": "Nar",
+  "category": "Yiyecek",
+  "credit": "Oliver Harries",
+  "source": "https://polyhaven.com/a/food_pomegranate_01",
+  "poly": true
+ },
+ {
+  "key": "ph_hamburger_buns",
+  "name": "Hamburger ekmeği",
+  "category": "Yiyecek",
+  "credit": "Alexander Shulha",
+  "source": "https://polyhaven.com/a/hamburger_buns",
+  "poly": true
+ },
+ {
+  "key": "ph_jug_01",
+  "name": "Sürahi",
+  "category": "Yiyecek",
+  "credit": "Kuutti Siitonen",
+  "source": "https://polyhaven.com/a/jug_01",
+  "poly": true
+ },
+ {
+  "key": "ph_lemon",
+  "name": "Sarı limon",
+  "category": "Yiyecek",
+  "credit": "Kuutti Siitonen",
+  "source": "https://polyhaven.com/a/lemon",
+  "poly": true
+ },
+ {
+  "key": "ph_metal_jug",
+  "name": "Metal sürahi",
+  "category": "Yiyecek",
+  "credit": "Anzor Lezhava",
+  "source": "https://polyhaven.com/a/metal_jug",
+  "poly": true
+ },
+ {
+  "key": "ph_modified_thermos",
+  "name": "Termos",
+  "category": "Yiyecek",
+  "credit": "Alex Weber",
+  "source": "https://polyhaven.com/a/modified_thermos",
+  "poly": true
+ },
+ {
+  "key": "ph_plastic_thermos",
+  "name": "Plastik termos",
+  "category": "Yiyecek",
+  "credit": "PierreB3D",
+  "source": "https://polyhaven.com/a/plastic_thermos",
+  "poly": true
+ },
+ {
+  "key": "ph_pot_enamel_01",
+  "name": "Emaye kap",
+  "category": "Yiyecek",
+  "credit": "Kuutti Siitonen",
+  "source": "https://polyhaven.com/a/pot_enamel_01",
+  "poly": true
+ },
+ {
+  "key": "ph_rusted_wheel_rim_02",
+  "name": "Jant II",
+  "category": "Yol",
+  "credit": "John Hutcheson",
+  "source": "https://polyhaven.com/a/rusted_wheel_rim_02",
+  "poly": true
+ },
+ {
+  "key": "ph_strawberry_chocolate_cake",
+  "name": "Çilekli pasta",
+  "category": "Yiyecek",
+  "credit": "Kuutti Siitonen",
+  "source": "https://polyhaven.com/a/strawberry_chocolate_cake",
+  "poly": true
+ }
+]

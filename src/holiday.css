@@ -1,0 +1,11 @@
+.yuletide{display:flex;align-items:center;position:relative;isolation:isolate;overflow:hidden;min-height:142px;margin-top:22px;margin-bottom:46px;background:linear-gradient(104deg,#101d23 8%,#0e3035 47%,#194651 100%);border:1px solid #73cbc539;border-radius:22px}
+.yuletide svg{position:absolute;right:0;bottom:0;height:100%;width:auto;max-width:68%;z-index:-1;mask-image:linear-gradient(90deg,transparent,#000 24%)}
+.wish{padding:26px 4%}.wish small{display:block;font-size:12px;color:#ffde91;letter-spacing:.18em;font-weight:700}
+.wish strong{display:block;color:#fff7e2;letter-spacing:-.04em;font-weight:760;font-size:clamp(22px,2.35vw,42px);margin-top:8px;line-height:1.15}
+.flight{animation:sleighRide 10s linear infinite}.deer{animation:prance 1.15s ease-in-out alternate infinite}.deer.lead{animation-delay:-.65s}.hoof{transform-origin:20px 4px;animation:hooves .62s ease-in-out infinite alternate}
+@keyframes sleighRide{0%{transform:translate(-575px,20px)}31%{transform:translate(-100px,3px)}54%{transform:translate(6px,0)}72%{transform:translate(118px,-10px)}100%{transform:translate(440px,-29px)}}
+@keyframes prance{to{transform:translateY(-5px)}}@keyframes hooves{to{transform:rotate(12deg)}}
+[data-sky-mode=none] .yuletide *{animation:none}
+@media(max-width:1000px){.yuletide{min-height:116px}.yuletide svg{height:auto;max-width:57%;width:520px}}
+@media(max-width:720px){.yuletide{align-items:start;justify-content:center;text-align:center;padding-bottom:clamp(82px,20vw,115px);min-height:0;margin-bottom:32px}.wish{padding:17px 8px 4px}.wish small{font-size:10px}.wish strong{margin-top:4px;font-size:22px}.yuletide svg{width:100%;max-width:none;mask-image:none}}
+@media(prefers-reduced-motion:reduce){.yuletide *{animation:none}}

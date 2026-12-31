@@ -1,0 +1,446 @@
+Ana Sayfa|Home
+Ana sayfa|Home
+Stüdyo|Studio
+Mağaza|Store
+Özellikler|Features
+Uyumluluk|Compatibility
+SSS|FAQ
+Stüdyoyu Başlat|Launch Studio
+Şu an ücretsiz|Currently free
+Beta · Şu an ücretsiz|Beta · Currently free
+Hayal et,|Imagine it.
+sahneni kur.|Build your scene.
+Hayal et, sahneni kur.|Imagine it. Build your scene.
+Hazır bir 3D model seç veya kendi dosyanı aç.|Pick a 3D model or open your own file.
+Avatarını giydir, aracını renklendir, sahneni dışa aktar.|Dress your avatar, paint your car and export your scene.
+Modellere Göz At|Browse models
+Kayıt gerekmez|No sign-up
+Yerel kayıt|Local saves
+Tarayıcıda çalışır|Runs in your browser
+Yeni yılınız kutlu olsun!|Happy New Year!
+İlham Kaynakları|Inspiration
+İlham kaynakları|Inspiration
+Bir karakterle başla. Dünyasını sen tasarla.|Start with a character. Build their world.
+Seçkinin tamamını keşfet ↗|Explore the collection ↗
+3D model|3D model
+Bir model seç, kendine uyarla.|Pick a model. Make it yours.
+Mağazada keşfet|Explore the store
+Modeli her açıdan incele. Bir sonraki modele geçtiğinde Geçmiş’ten çalışmana geri dön.|Explore every angle. Switch models and return to your work from History.
+Hazır modeller ↗|Ready-made models ↗
+Avatarını kişiselleştir|Style your avatar
+Saç, kıyafet ve ten tonunu seç. Hareket şeridinde avatarının nasıl göründüğünü izle.|Choose hair, clothing and skin tone. Use the motion bar to see your avatar in action.
+Avatarlar ↗|Avatars ↗
+Yüzeyleri düzenle|Customize surfaces
+Otomobilin boyasını değiştir veya bir ormana sonbahar renklerini getir. Seçenekler modele göre açılır.|Repaint a car or bring autumn colors to a forest. Explore options tailored to each model.
+Doğa ve orman ↗|Nature and forests ↗
+40 sn · Türkçe|40 sec · Studio tour
+Stüdyoyu keşfet|Discover Studio
+Model seçiminden dışa aktarmaya kadar ilk çalışmana eşlik eden kısa ve canlı bir tur.|A quick tour from your first model to the final export.
+Mağazayı aç ↗|Open the store ↗
+Sahneni her projeye taşı.|Bring your scene to any project.
+LUMİNA, dosyalarını kullandığın araçlara hazır biçimde ulaştırır.|Take your work from LUMİNA to the tools you already use.
+Unity ile hazır|Ready for Unity
+GLB dosyanı glTFast akışıyla içeri al. Materyal ve hareketleri sahnende düzenle.|Import your GLB with glTFast. Edit materials and animations in your scene.
+Unity rehberi ↗|Unity guide ↗
+Unreal Engine uyumlu|Works with Unreal Engine
+glTF içeriğini projenin içine aktar, yüzeyleri ve animasyonları kendi düzeninde sürdür.|Import glTF assets and refine their surfaces and animations in your project.
+Unreal Engine rehberi ↗|Unreal Engine guide ↗
+GPT 6.3 Astra ile fikirden sahneye|Plan your scene with GPT 6.3 Astra
+GLB dosyanı projene ekle. Sohbette dosya yolunu ve istediğin sahneyi tarif et, Three.js için yükleme kodu iste.|Add your GLB to your project. Describe the file path and scene in chat and ask for Three.js loader code.
+Three.js ile sahneye ekle ↗|Add it with Three.js ↗
+Tüm yanıtları oku ↗|Read all answers ↗
+LUMİNA’YA ULAŞ|CONTACT LUMİNA
+Bir sonraki fikir|The next idea
+senden gelsin.|could be yours.
+Koleksiyonda hangi modeli görmek istersin? Bir fikrin varsa yaz. Bir hata bildiriyorsan modelin adını ve hangi adımda takıldığını da ekle.|What should we add next? Send us your ideas. For a bug report, include the model name and the step where you got stuck.
+Görüşünü yaz|Share your feedback
+Yanıt adresini ekle|Include your email
+Bize ilet|Send it to us
+X’te LUMİNA ↗|LUMİNA on X ↗
+Geri bildirim formu|Send feedback
+Mesajın ekibimize ulaşır. Gerekirse 24 saat içinde sana dönüş yaparız.|Your message goes to our team. We’ll get back to you within 24 hours if needed.
+E-posta adresin|Your email
+sen@ornek.com|you@example.com
+Mesajın|Your message
+LUMİNA hakkında ne düşünüyorsun?|What do you think about LUMİNA?
+Mesajı gönder|Send message
+Mesajın ulaştı.|Message received.
+ALINDI|RECEIVED
+Ana sayfaya dön ↗|Return home ↗
+Hakkında|About
+Dosya biçimleri|File formats
+Sorun giderme|Troubleshooting
+Projeye aktar|Export guides
+Yardım|Help
+Bize yaz|Contact us
+Politikalar|Policies
+Gizlilik politikası|Privacy policy
+Çerezler|Cookies
+Kullanım koşulları|Terms of use
+© 2027 LUMİNA. Tüm hakları saklıdır.|© 2027 LUMİNA. All rights reserved.
+Başa dön ↑|Back to top ↑
+Bu sayfada|On this page
+Stüdyoyu aç ↗|Open Studio ↗
+Başka bir sorun mu var?|Still have questions?
+Bize ulaş ↗|Contact us ↗
+Sık sorulan soruları incele ↗|View frequently asked questions ↗
+Tema|Theme
+Arka plan teması|Background theme
+Ateş böcekleri|Fireflies
+Kar yağışı|Snow
+Yıldızlar|Stars
+Kutup ışıkları|Northern lights
+Kış fırtınası|Blizzard
+Bahar yaprakları|Petals
+Yağmur|Rain
+Kayan yıldızlar|Shooting stars
+Su küreleri|Bubbles
+Hareketsiz|Still
+Model Mağazası|Model Store
+Her model ayrı bir çalışma olarak saklanır. Geçmişten dilediğin an geri dönebilirsin.|Each model is saved separately. Reopen any project from History.
+Hazır Modeller|Ready-made models
+Düzenlenebilir Modeller|Editable models
+Hazır modellerin parçaları düzenlenemez.|Ready-made models have fixed parts.
+Genel görünümü ve uygun figürlerde ten tonunu değiştirebilirsin.|Adjust the overall look or skin tone on supported figures.
+Parça düzenlemek için buraya geç ↗|Edit individual parts here ↗
+Avatarını kişiselleştir.|Personalize your avatar.
+Saç, kıyafet, ten tonu ve hareket seçeneklerini kendi karakterinde dene.|Try hair, clothing, skin tones and motion on your character.
+Modelin sunduğu seçenekleri incele.|Explore the available options.
+Parça seçimi özgün materyali, üç bölge seçimi ise alt, orta veya üst yüzeyleri değiştirir.|Choose individual materials or edit the lower, middle and upper zones.
+Öne Çıkanlar|Highlights
+Geçmiş|History
+Proje aç|Open project
+Proje kaydet|Save project
+Projeyi kaydet|Save project
+İçe aktar|Import
+Dışa aktar|Export
+Kapat|Close
+Yükleniyor…|Loading…
+Sahne|Scene
+Paketler|Collections
+Karakterler|Characters
+Kadın|Female
+Erkek|Male
+Düzenlenebilir Avatarlar|Editable avatars
+Avatarlar|Avatars
+Otomobiller|Cars
+Doğa ve orman|Nature and forests
+Mimari|Architecture
+Yollar ve sokaklar|Roads and streets
+Oyun ekipmanı|Game equipment
+Mobilya|Furniture
+Yiyecekler|Food
+Yiyecek|Food
+Oyun salonu|Arcade
+Hayvanlar|Animals
+Fantastik|Fantasy
+Havacılık|Aviation
+Raylı sistemler|Railways
+Deniz araçları|Boats
+Kamyonlar|Trucks
+Teknoloji|Tech
+Dekor ve sanat|Art and decor
+Aydınlatma|Lighting
+Stil ve aksesuar|Style and accessories
+Silahlar ve askerî donanım|Game props and equipment
+Müzik|Music
+Uzay|Space
+Atölye|Workshop
+Dosyalarım|My files
+Tabancalar|Pistols
+Makineli tabancalar|Submachine guns
+Makineli tüfekler|Machine guns
+Lazer ve bilimkurgu|Laser and sci-fi
+Tüfekler|Rifles
+Ordu donanımı|Military props
+Roket ve bomba|Rockets and grenades
+Diğer|Other
+Tümü|All
+Saç|Hair
+Kıyafet|Outfit
+Kıyafet rengi|Outfit color
+Saç tonu|Hair color
+Saç modelleri|Hairstyles
+Ten tonu|Skin tone
+Yakından incele|Take a closer look
+Tam boy|Full body
+Yüz|Face
+Kol|Arm
+El|Hand
+Ayak|Foot
+Yüz ifadesi|Expression
+Gözlük tak veya çıkar|Toggle glasses
+Çerçeve stili|Frame style
+Özgün saç|Original hair
+Bir kesim seçerek yedi stilini incele.|Choose a haircut to explore seven styles.
+Aksiyon önizlemesi|Action preview
+Gömlek|Shirt
+Tişört|T-shirt
+Pantolon|Trousers
+Resmî|Formal
+Takım elbise|Suit
+Ceket|Jacket
+Elbise|Dress
+Özgün|Original
+Özgün görünüm|Original look
+Hareket|Motion
+Hareketler|Motions
+Durdur|Stop
+Oynat|Play
+Duraklat|Pause
+Geri al|Undo
+Yinele|Redo
+Kaydet|Save
+Çalışma geçmişi|Project history
+Paket değiştir|Change collection
+Bu pakette ara…|Search this collection…
+Katmanlar|Layers
+Kamera|Camera
+Ön|Front
+Üst|Top
+Alt|Bottom
+Sağ|Right
+Sol|Left
+Arka|Back
+Görünüm|View
+Bekleme|Idle
+Yürüme|Walk
+Koşma|Run
+Koşu|Run
+El sallama|Wave
+Konuşma|Talk
+Sunum|Present
+Tartışma|Argue
+Kutlama|Cheer
+Kahkaha|Laugh
+İçme|Drink
+Çok açık|Very light
+Açık|Light
+Buğday|Wheat
+Bronz|Bronze
+Zeytin|Olive
+Şeftali|Peach
+Açık buğday|Light wheat
+Sıcak kahve|Warm brown
+Kestane|Chestnut
+Koyu kahve|Deep brown
+Çok koyu|Very deep
+Düzenlenebilir avatarları gör|See editable avatars
+Bu figürde sunum hareketleri ve yüzey düzenleme kullanılabilir.|You can preview this figure from different angles and adjust its appearance.
+Ten tonunu seç ve sonucu yakından incele. Bu figürde giysiler ve saç sabittir.|Choose a skin tone and zoom in. Hair and clothing are fixed on this figure.
+Hazır karakter · Ten tonu ve sunum|Ready-made figure · Skin tone and views
+Hazır model · Görünüm|Ready-made model · Appearance
+Hazır model · Parçalar sabit|Ready-made model · Fixed parts
+Tek parça görünümünü incele. Renk seçimi modelin genel tonunu değiştirir.|Explore this model as a whole. Colors affect its overall appearance.
+Alt, orta veya üst bölgeye dokun. Bu seçimler modelin yüksekliğine göre ayrılmış yüzeyleri etkiler. Hazır stiller üç bölgeyi birlikte değiştirir.|Choose a lower, middle or upper surface. Zones follow the model’s height. Presets change all three at once.
+Dizilim|Layout
+Tek model|Single
+Küçük orman|Forest
+Üçlü küme|Group of three
+Yan yana|Row
+Yarım yay|Semicircle
+Hazır stiller|Presets
+İlkbahar|Spring
+Sonbahar|Autumn
+Kış|Winter
+Doğal|Natural
+Yüzey bölgesi|Surface zone
+Yüzey|Surface
+Renk seçenekleri|Colors
+Bakış açısı|Camera angle
+Boya seçenekleri|Paint options
+Hazır varyantlar|Variants
+Parça seç|Choose a part
+Ekipman parçaları|Equipment parts
+Gövde|Body
+Kaplama|Finish
+Işık şeridi|Light strip
+Geri tepme|Recoil
+Sağ ve sol profil|Side views
+Dönüş|Turntable
+Pozlu|Posed
+Figür|Figure
+Parça|Part
+Oyun|Game
+Detaylı|Detailed
+Nötr|Neutral
+Gülümse|Smile
+Şaşkın|Surprised
+Üzgün|Sad
+Ciddi|Serious
+Göz kırp|Wink
+Heyecanlı|Excited
+Silah tutma|Hold prop
+Atış|Fire
+Basit editör|Simple editor
+Sahne dönüşü|Turntable
+Saç, kıyafet, hareket|Hair, clothing, motion
+Stilize oyun modeli|Stylized game asset
+3 bölge · Dizilim · Stil|3 zones · Layout · Style
+Önce değiştirmek istediğin parçayı seç. Boya ve yüzey bitişi yalnızca seçimine uygulanır.|Choose a part first. Paint and finish apply only to your selection.
+Yüzey seç, mat veya metalik görünümü dene. Silueti daha rahat görmek için yan görünüme geç.|Select a surface and try a matte or metallic look. Use the side view to inspect the silhouette.
+Önce bir yüzeye dokun. Seçtiğin renk yalnızca o yüzeyde görünür.|Choose a surface. The color will apply only to that surface.
+
+Sahnen hazır|Your scene is ready
+Bir model seç veya dosyanı buraya bırak.|Choose a model or drop a file here.
+Sonuç yok|No results
+Devam etmek için bir kart seç.|Choose a card to continue.
+✓ Yerel kayıt|✓ Saved locally
+Ortam|Environment
+Arka plan|Background
+Gülme|Laugh
+Alkış|Clap
+Düşünme|Think
+Omuz silkme|Shrug
+Telefon|Phone
+İnsan|Character
+At kuyruğu|Ponytail
+Fransız bob|French bob
+Katlı|Layered
+Kısa|Short
+Uzun|Long
+Örgü|Braid
+Kabarık|Full
+Hacimli|Volume
+Sola taralı|Left part
+Sağa taralı|Right part
+Dalgalı|Wavy
+Gün|Day
+Gece|Night
+Kum|Sand
+Orman|Forest
+kot|jeans
+etek|skirt
+şort|shorts
+spor|sneakers
+bot|boots
+Kapüşonlu|Hoodie
+Trençkot|Trench coat
+Modeli indir|Download model
+Dosya|File
+Tüm model|Entire model
+Seçili parça|Selected part
+Hareketleri ve dokuları saklamak için|Preserve animation and textures
+önerilen|recommended
+gömülü dokular|embedded textures
+Görünür pozun sabit geometrisi için. Dokular ve iskelet bu üç dosyada yer almaz.|Export the current pose as static geometry. These three formats do not include textures or a skeleton.
+Model içe aktar|Import model
+Dosyaları seç|Select files
+Dosya ve dokular kontrol ediliyor…|Checking files and textures…
+Proje paketleniyor…|Saving project…
+Proje dosyası hazır.|Project file ready.
+Arka plan teması|Background theme
+Kişiselleştir|Customize
+Renk seç|Choose color
+Yüzey bitişi|Finish
+Geniş|Wide
+Yüksek|Tall
+Kompakt|Compact
+Ölçü|Size
+İncele|Inspect
+Üst bölüm|Upper section
+Alt bölüm|Lower section
+Seçili yüzey|Selected surface
+Üst bölge|Upper zone
+Orta bölge|Middle zone
+Alt bölge|Lower zone
+Saten|Satin
+Parlak|Gloss
+Mat|Matte
+Ekipman türü|Equipment type
+Gövde ve detaylar|Body and details
+Yapı detayları|Building details
+Yol yüzeyleri|Road surfaces
+Bitki yüzeyleri|Plant surfaces
+Aksesuar|Accessory
+Ayakkabı|Shoes
+Model türü|Model type
+Gün ışığı|Daylight
+İndir|Download
+Otomobil|Car
+Doğa|Nature
+Araç|Vehicle
+Bina|Building
+Yol|Road
+Geri|Back
+İleri|Forward
+Lamba parçaları|Lamp parts
+Renk|Color
+Yüzeyler|Surfaces
+Doku|Texture
+Üçgen|Triangles
+Yüzey rengi|Surface color
+Materyal|Material
+Yeni sahne|New scene
+Kapsam|Scope
+Çalışma açılıyor…|Opening project…
+Dosyayı aç|Open file
+Zümrüt zırh|Emerald armor
+Gül konak|Rose manor
+Taş muhafız|Stone guardian
+Gece devriyesi|Night patrol
+Kızıl Kanat|Crimson wing
+Dikenli dost|Prickly companion
+Klasik Roadster|Classic roadster
+Sis büyücüsü|Mist mage
+Bakır tilki|Copper fox
+Yıldız fırlatıcı|Star launcher
+Kızıl titan|Crimson titan
+Gece atı|Night horse
+Kuzeyin baltası|Northern axe
+Bakır kalp|Copper heart
+Hazır figürler ve doğal ten tonları|Ready-made figures and natural skin tones
+Özenle seçilmiş 3D modeller|Handpicked 3D models
+Büyülü nesneler ve tasarımlar|Enchanted objects and designs
+Vahşi yaşam ve evcil hayvanlar|Wildlife and pets
+Uçaklar ve helikopterler|Planes and helicopters
+Enstrümanlar ve ses ekipmanı|Instruments and audio equipment
+Gövde, jant ve iç detaylar|Body, wheels and interior
+Koltuklar, masalar ve iç mekân|Chairs, tables and interiors
+Ev, şehir ve yol aksesuarları|Houses, cities and street furniture
+Kavşaklar, yollar ve kent|Intersections, streets and cities
+Bitkiler ve açık alanlar|Plants and outdoor spaces
+Lambalar, fenerler ve avizeler|Lamps, lanterns and chandeliers
+Heykeller ve dekoratif objeler|Sculptures and decor
+Elektronik ve ses sistemleri|Electronics and audio systems
+El aletleri ve ekipmanlar|Tools and equipment
+İş makineleri ve ağır araçlar|Construction and heavy vehicles
+Saç, giysi ve aksesuarlar|Hair, clothes and accessories
+Tekneler, gemiler ve liman|Boats, ships and harbors
+Trenler ve tramvaylar|Trains and trams
+Mekikler ve uzay istasyonları|Spacecraft and space stations
+Oyun aksesuarları, araçlar ve ekipman|Game props, vehicles and equipment
+Atari ve eğlence makineleri|Arcade machines
+Yemekler ve mutfak|Food and kitchen
+Kendi 3D dosyalarını aç|Open your own 3D files
+Önceki modeller|Previous models
+Sonraki modeller|Next models
+Hazır renk varyantları|Color presets
+Tümünü gör|View all
+Parça seçimi|Part selection
+Gövde · Kapılar · Direksiyon|Body · Doors · Steering
+Boya · Jant · İç tasarım|Paint · Wheels · Interior
+Cephe · Çatı · Bahçe|Facade · Roof · Garden
+Öne Çıkanlar|Highlights
+Özenle seçilmiş 3D modeller|Handpicked 3D models
+Seçki|Collection
+Vitrin|Featured
+3D model|3D model
+Model bilgileri|Model information
+Köşe|Vertices
+Eklem referansı|Joint references
+Şekil hedefi|Morph targets
+Lisans kaydı ↗|License details ↗
+Sahneye ekle|Add to scene
+Modeli aç|Open model
+Başa dön|Restart
+Döngü|Loop
+Animasyon|Animation
+Hız|Speed
+Arka plan|Background
+İç kaplama|Interior
+Geri bildirim|Feedback
+Kütüphaneden sil|Remove from library
+Seçili modeli düzenle|Edit selected model
+Kendi dosyan|Your file
+Sayılar modelin tüm parçalarını kapsar.|The totals include all model parts.
