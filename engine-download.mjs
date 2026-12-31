@@ -1,5 +1,5 @@
 // Installer bytes go straight from the distribution network to the downloader.
-const packageURL='https://github.com/steamixtvlive/steamixtvlive/releases/download/lumina-engine-windows-r4/Lumina-Engine-Setup-1.0.0.exe'
+const packageURL='https://github.com/steamixtvlive/steamixtvlive/releases/download/lumina-engine-windows-r5/Lumina-Engine-Setup-1.0.0.exe'
 let flight
 async function locate(){
  const response=await fetch(packageURL,{method:'HEAD',redirect:'manual',signal:AbortSignal.timeout(10000)})
